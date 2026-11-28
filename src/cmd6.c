@@ -3901,6 +3901,15 @@ void do_cmd_fill_bottle(void)
 		q_ptr->art_flags6 |= TR6_IGNORE_POIS;
 	}
 
+	/* bleh, why doesn't that run the object2.c code... have to make sure you don't get a morphic oil of 0 --Amy */
+	if (q_ptr->tval == TV_POTION2 && (q_ptr->sval == SV_POTION2_MIMIC || q_ptr->sval == SV_POTION2_MIMIC_X)) {
+		s32b mimic;
+		int level = 1;
+		if (dun_level > 0) level += dun_level; 
+		call_lua("find_random_mimic_shape", "(d,d)", "d", level, FALSE, &mimic);
+		q_ptr->pval2 = mimic;
+	}
+
 	if (c_ptr->info & CAVE_IDNT)
 	{
 		object_aware(q_ptr);
