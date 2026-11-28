@@ -864,6 +864,36 @@ C:a:O:21:3:1d1
 C:a:O:111:50:1d1
 C:a:g:All Gods
 
+C:a:N:Melee Mage
+C:a:D:A mage who prefers melee combat and knows only a few spells
+C:a:k:+0:+800:Combat
+C:a:k:+0:+300:Weaponmastery
+C:a:k:-1000:-600:Mana
+C:a:k:+0:+800:Axe-mastery
+C:a:k:+0:+800:Polearm-mastery
+C:a:k:+0:+600:Hafted-mastery
+C:a:k:+0:+400:Sword-mastery
+C:a:k:+0:+500:Two-handed
+C:a:k:+0:+300:Fire
+C:a:k:+0:-500:Water
+C:a:k:+0:-500:Air
+C:a:k:+0:-100:Earth
+C:a:k:+0:-700:Conveyance
+C:a:k:+0:-700:Nature
+C:a:k:+0:-700:Temporal
+C:a:k:+0:-700:Divination
+C:a:k:+0:-700:Meta
+C:a:k:+0:-700:Necromancy
+C:a:k:+0:-700:Mind
+C:a:k:+0:-500:Hell
+C:a:k:+0:-700:Elemental
+C:a:k:+0:-500:Celestial
+C:a:k:+0:-300:Thaumaturgy
+C:a:k:+0:-300:Runecraft
+C:a:O:24:11:1d1
+C:a:O:111:50:1d1
+C:a:g:All Gods
+
 #C:a:N:Weird mage
 #C:a:D:Mage with weird skills
 #C:a:k:+0:+200:Magic-Device
