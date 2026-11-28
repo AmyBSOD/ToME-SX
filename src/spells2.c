@@ -8881,19 +8881,21 @@ void call_chaos(void)
 	int plev = p_ptr->lev;
 	bool line_chaos = FALSE;
 
-	int hurt_types[30] =
+	int hurt_types[36] =
 	        {
 	                GF_ELEC, GF_POIS, GF_ACID, GF_COLD,
 	                GF_FIRE, GF_MISSILE, GF_ARROW, GF_PLASMA,
 	                GF_HOLY_FIRE, GF_WATER, GF_LITE, GF_DARK,
 	                GF_FORCE, GF_INERTIA, GF_MANA, GF_METEOR,
 	                GF_ICE, GF_CHAOS, GF_NETHER, GF_DISENCHANT,
+			    /* 20 */
 	                GF_SHARDS, GF_SOUND, GF_NEXUS, GF_CONFUSION,
 	                GF_TIME, GF_GRAVITY, GF_ROCKET, GF_NUKE,
-	                GF_HELL_FIRE, GF_DISINTEGRATE
+	                GF_HELL_FIRE, GF_DISINTEGRATE, GF_NERVE, GF_MIND,
+                      GF_ETHER, GF_RADIOWAVE, GF_AMOEBAE, GF_UNBREATH
 	        };
 
-	Chaos_type = hurt_types[randint(30) - 1];
+	Chaos_type = hurt_types[randint(36) - 1];
 	if (randint(4) == 1) line_chaos = TRUE;
 
 #if 0
@@ -8908,23 +8910,23 @@ void call_chaos(void)
 			if (dummy - 5)
 			{
 				if (line_chaos)
-					fire_beam(Chaos_type, dummy, 75);
+					fire_beam(Chaos_type, dummy, 500);
 				else
-					fire_ball(Chaos_type, dummy, 75, 2);
+					fire_ball(Chaos_type, dummy, 500, 2);
 			}
 		}
 	}
 	else if (randint(3) == 1)
 	{
-		fire_ball(Chaos_type, 0, 300, 8);
+		fire_ball(Chaos_type, 0, 1000, 8);
 	}
 	else
 	{
 		if (!get_aim_dir(&dir)) return;
 		if (line_chaos)
-			fire_beam(Chaos_type, dir, 150);
+			fire_beam(Chaos_type, dir, 750);
 		else
-			fire_ball(Chaos_type, dir, 150, 3 + (plev / 35));
+			fire_ball(Chaos_type, dir, 750, 3 + (plev / 35));
 	}
 }
 
