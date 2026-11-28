@@ -170,8 +170,8 @@ byte value_check_aux1_magic(object_type *o_ptr)
 		}
 	}
 
-	/* No feeling */
-	return (SENSE_NONE);
+	/* Default to average (used to be no feeling in vanilla...) --Amy */
+	return (SENSE_AVERAGE);
 }
 
 
@@ -349,6 +349,7 @@ byte select_sense(object_type *o_ptr, bool ok_combat, bool ok_magic, bool ok_mis
 	case TV_STAFF:
 	case TV_ROD:
 	case TV_ROD_MAIN:
+	case TV_FOOD:
 		{
 			if (ok_magic) return 2;
 			break;
