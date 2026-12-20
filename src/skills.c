@@ -88,8 +88,8 @@ void increase_skill(int i, s16b *invest)
  */
 void decrease_skill(int i, s16b *invest)
 {
-	/* Cannot decrease more */
-	if (!invest[i]) return;
+	/* Cannot decrease more - Amy edit: if I'm in wizard mode, I can decrease skills as much as I like */
+	if (!invest[i] && !wizard) return;
 
 	/* The skill cannot be decreased */
 	if (!s_info[i].mod) return;

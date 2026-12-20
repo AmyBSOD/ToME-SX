@@ -10781,6 +10781,14 @@ static void process_monster(int m_idx, bool is_frien)
 		}
 	}
 
+	/* Handle temporary locomotion, by Amy */
+
+	if (m_ptr->canlocomote)
+	{
+		m_ptr->canlocomote--;
+		if (m_ptr->canlocomote < 0) m_ptr->canlocomote = 0; /* fail safe */
+	}
+
 	/* Handle slowness, by Amy because it's dumb if slowed monsters never un-slow
 	 * this still carries the problem that if a monster is slowed down considerably, it'll rarely get a turn and therefore rarely run this code... */
 	if (m_ptr->mspeed < r_ptr->speed)
@@ -11680,8 +11688,8 @@ static void process_monster(int m_idx, bool is_frien)
 			do_move = FALSE;
 		}
 
-		/* Some monsters never move */
-		if (do_move && (r_ptr->flags1 & RF1_NEVER_MOVE))
+		/* Some monsters never move... unless you try to hockey-stick them (change by Amy) */
+		if (do_move && !(m_ptr->canlocomote) && (r_ptr->flags1 & RF1_NEVER_MOVE))
 		{
 			/* Hack -- memorize lack of attacks */
 			/* if (m_ptr->ml) r_ptr->r_flags1 |= (RF1_NEVER_MOVE); */

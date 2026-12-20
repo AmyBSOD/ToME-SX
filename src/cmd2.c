@@ -4009,6 +4009,14 @@ void do_cmd_fire(void)
 						/* Message */
 						message_pain(c_ptr->m_idx, tdam);
 
+						/* if you hockey-stick a stationary monster, it should temporarily become capable of moving --Amy */
+						if (!projectable_monst(m_ptr->fy, m_ptr->fx, p_ptr->py, p_ptr->px) && (m_ptr->status < 0) ) {
+							if (m_ptr->canlocomote < 2) {
+								m_ptr->canlocomote = 2;
+								if (magik(33)) m_ptr->canlocomote = 3;
+							}
+						}
+
 						if (special) attack_special(m_ptr, special, tdam);
 
 						/* Take note */
@@ -4526,6 +4534,14 @@ void do_cmd_throw(void)
 
 					if (special) attack_special(m_ptr, special, tdam);
 
+					/* if you hockey-stick a stationary monster, it should temporarily become capable of moving --Amy */
+					if (!projectable_monst(m_ptr->fy, m_ptr->fx, p_ptr->py, p_ptr->px) && (m_ptr->status < 0) ) {
+						if (m_ptr->canlocomote < 2) {
+							m_ptr->canlocomote = 2;
+							if (magik(33)) m_ptr->canlocomote = 3;
+						}
+					}
+
 					/* Anger friends */
 					if (!(k_info[q_ptr->k_idx].tval == TV_POTION))
 					{
@@ -4897,6 +4913,14 @@ void do_cmd_boomerang(void)
 				{
 					/* Message */
 					message_pain(c_ptr->m_idx, tdam);
+
+					/* if you hockey-stick a stationary monster, it should temporarily become capable of moving --Amy */
+					if (!projectable_monst(m_ptr->fy, m_ptr->fx, p_ptr->py, p_ptr->px) && (m_ptr->status < 0) ) {
+						if (m_ptr->canlocomote < 2) {
+							m_ptr->canlocomote = 2;
+							if (magik(33)) m_ptr->canlocomote = 3;
+						}
+					}
 
 					if (special) attack_special(m_ptr, special, tdam);
 

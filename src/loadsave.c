@@ -4195,6 +4195,7 @@ static void do_monster(monster_type *m_ptr, int flag)
 	do_byte(&m_ptr->stunned, flag);
 	do_byte(&m_ptr->confused, flag);
 	do_byte(&m_ptr->monfear, flag);
+	do_s32b(&m_ptr->canlocomote, flag);
 	do_u32b(&m_ptr->smart, flag);
 	do_s16b(&m_ptr->status, flag);
 	do_s16b(&m_ptr->possessor, flag);

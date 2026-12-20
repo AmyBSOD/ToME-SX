@@ -1071,6 +1071,8 @@ struct monster_type
 
 #endif
 
+	s32b canlocomote;		/* for when you hockey-stick a stationary monster --Amy */
+
 	u32b smart;			/* Field for "smart_learn" */
 
 	s16b status;                    /* Status(friendly, pet, companion, ..) */

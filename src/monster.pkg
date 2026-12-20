@@ -1641,6 +1641,11 @@ struct monster_type
 	 * @note Monster "energy" 
 	 */
 	byte energy;
+	/** @structvar stealdetect
+	 * @brief Number
+	 * @note Monster has caught you stealing
+	 */
+	byte stealdetect;
 
 	/** @structvar stunned
 	 * @brief Number
@@ -1692,6 +1697,12 @@ struct monster_type
 	 * @note Object being held (if any) 
 	 */
 	s16b hold_o_idx;
+
+	/** @structvar canlocomote
+	 * @brief Number
+	 * @note Monster can move even when nonmoving
+	 */
+	s32b canlocomote;
 
 	/** @structvar smart
 	 * @brief Number
