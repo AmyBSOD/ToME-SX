@@ -7078,7 +7078,7 @@ void do_cmd_zap_rod(void)
 	}
 
 
-	/* Non-directed rods */
+	/* Non-directed rods; add ones with higher pvals below */
 	if (o_ptr->pval < SV_ROD_MIN_DIRECTION)
 	{
 		require_dir = FALSE;
@@ -7092,6 +7092,7 @@ void do_cmd_zap_rod(void)
 		case SV_ROD_DETECT_TRAP:
 		case SV_ROD_HAVOC:
 		case SV_ROD_HOME:
+		case SV_ROD_SEISMIC_WAVE:
 			{
 				require_dir = FALSE;
 				break;
@@ -7527,6 +7528,51 @@ void do_cmd_zap_rod(void)
 	case SV_ROD_COLD_BALL:
 		{
 			fire_ball(GF_COLD, dir, 250, 2);
+
+			ident = TRUE;
+
+			break;
+		}
+
+	case SV_ROD_SHOCK_FIELD:
+		{
+			fire_cloud(GF_ELEC, dir, 40, 2, 6);
+
+			ident = TRUE;
+
+			break;
+		}
+
+	case SV_ROD_INUNDATION:
+		{
+			fire_cloud(GF_WAVE, dir, 100, 2, 7);
+
+			ident = TRUE;
+
+			break;
+		}
+
+	case SV_ROD_RADIOWAVES:
+		{
+			fire_cloud(GF_RADIOWAVE, dir, 50, 2, 10);
+
+			ident = TRUE;
+
+			break;
+		}
+
+	case SV_ROD_NERVELINE:
+		{
+			fire_wall(GF_NERVE, dir, 30, 4);
+
+			ident = TRUE;
+
+			break;
+		}
+
+	case SV_ROD_SEISMIC_WAVE:
+		{
+			fire_wave(GF_GRAVITY, 0, 175, 0, 8, EFF_WAVE);
 
 			ident = TRUE;
 

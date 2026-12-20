@@ -2066,9 +2066,9 @@
 #define SV_ROD_ELEC_BALL                25
 #define SV_ROD_FIRE_BALL                26
 #define SV_ROD_COLD_BALL                27
-#define SV_ROD_HAVOC                    28
-#define SV_ROD_DETECT_TRAP              29
-#define SV_ROD_HOME                     30
+#define SV_ROD_HAVOC                    28 /* nondirectional */
+#define SV_ROD_DETECT_TRAP              29 /* nondirectional */
+#define SV_ROD_HOME                     30 /* nondirectional */
 #define SV_ROD_NEXUS_BOLT               31
 #define SV_ROD_NETHER_BALL              32
 #define SV_ROD_WATER_BALL               33
@@ -2077,6 +2077,11 @@
 #define SV_ROD_DARK_BOLT                36
 #define SV_ROD_ICE_BALL                 37
 #define SV_ROD_TIME_BOLT                38
+#define SV_ROD_SHOCK_FIELD              39
+#define SV_ROD_INUNDATION               40
+#define SV_ROD_RADIOWAVES               41
+#define SV_ROD_NERVELINE                42
+#define SV_ROD_SEISMIC_WAVE             43 /* nondirectional */
 
 
 /* The "sval" codes for TV_ROD_MAIN(Rods) */

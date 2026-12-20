@@ -28,7 +28,7 @@ M:R:7661
 M:r:95
 
 # Maximum number of items in k_info.txt
-M:K:1272
+M:K:1277
 
 # Maximum number of vaults in v_info.txt
 M:V:312
