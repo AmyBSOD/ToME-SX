@@ -2409,6 +2409,50 @@ static bool quaff_potion(int tval, int sval, int pval, int pval2)
 				break;
 			}
 
+		case SV_POTION_MIMICRY:
+			{
+				if (!p_ptr->mimic_form)
+				{
+					s32b mimic;
+					int level = 1;
+					if (dun_level > 0) level += dun_level; 
+					call_lua("find_random_mimic_shape", "(d,d)", "d", level, FALSE, &mimic);
+					set_mimic(50, mimic, p_ptr->lev);
+
+					/* Redraw title */
+					p_ptr->redraw |= (PR_TITLE);
+
+					/* Recalculate bonuses */
+					p_ptr->update |= (PU_BONUS);
+
+					ident = TRUE;
+				}
+
+				break;
+			}
+
+		case SV_POTION_MIMICRY_X:
+			{
+				if (!p_ptr->mimic_form)
+				{
+					s32b mimic;
+					int level = 1;
+					if (dun_level > 0) level += dun_level; 
+					call_lua("find_random_mimic_shape", "(d,d)", "d", level, FALSE, &mimic);
+					set_mimic(500, mimic, p_ptr->lev);
+
+					/* Redraw title */
+					p_ptr->redraw |= (PR_TITLE);
+
+					/* Recalculate bonuses */
+					p_ptr->update |= (PU_BONUS);
+
+					ident = TRUE;
+				}
+
+				break;
+			}
+
 		case SV_POTION_SLOW_POISON:
 			{
 				if (set_poisoned(p_ptr->poisoned / 2)) ident = TRUE;

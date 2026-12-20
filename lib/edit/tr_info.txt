@@ -5428,6 +5428,21 @@ I:50:2:50:4:30:0d0:s
 D:Nasty!
 F:FLOOR
 
+N:1071:Mimicry Trap
+I:5:10:5:0:10:0d0:G
+D:This morphed you into something horrible!
+F:FLOOR | CHEST | DOOR
+
+N:1072:Greater Mimicry Trap
+I:6:5:5:0:30:0d0:G
+D:This morphed you into something really horrible!
+F:FLOOR | CHEST | DOOR
+
+N:1073:Ultimate Mimicry Trap
+I:7:2:5:0:50:0d0:G
+D:This morphed you into something utterly horrible!
+F:FLOOR | CHEST | DOOR
+
 # I:diff:prob:another:pval:minlevel:damage:color
 # I:diff:prob:            :minlevel:      :color
 

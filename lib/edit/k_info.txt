@@ -10726,6 +10726,26 @@ F:RES_ETHER
 f:RES_ETHER
 D:This light cloak protects you from etherwind. 
 
+N:1270:Mimicry
+G:!:d
+I:71:14:0
+W:5:0:0:500
+A:1/3
+P:0:1d1:0:0:0
+F:FOUNTAIN
+D:This concoction can transform your body for a short period of time. 
+D:What you transform into is random, though, so use at your own risk. 
+
+N:1271:Greater Mimicry
+G:!:d
+I:71:54:0
+W:30:0:0:5000
+A:30/5
+P:0:1d1:0:0:0
+F:FOUNTAIN
+D:This concoction can transform your body for a period of time. 
+D:What you transform into is random, though, so use at your own risk. 
+
 # N:number:name
 # G:glyph:color
 # I:tval:sval:pval:spell, tval being type, sval being subtype, pval being a bonus to the pval-based property

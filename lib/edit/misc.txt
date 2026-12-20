@@ -28,7 +28,7 @@ M:R:7661
 M:r:95
 
 # Maximum number of items in k_info.txt
-M:K:1270
+M:K:1272
 
 # Maximum number of vaults in v_info.txt
 M:V:312
@@ -52,7 +52,7 @@ M:E:597
 M:D:113
 
 # Maximum number of trap types in tr_info.txt
-M:U:1071
+M:U:1074
 
 # Maximum number of terrain types in wf_info.txt
 M:W:59

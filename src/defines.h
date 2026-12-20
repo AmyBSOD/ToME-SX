@@ -2177,7 +2177,7 @@
 #define SV_POTION_SLEEP                 11
 #define SV_POTION_LEARNING              12
 #define SV_POTION_LOSE_MEMORIES         13
-/* xxx */
+#define SV_POTION_MIMICRY               14
 #define SV_POTION_RUINATION             15
 #define SV_POTION_DEC_STR               16
 #define SV_POTION_DEC_INT               17
@@ -2217,7 +2217,7 @@
 #define SV_POTION_INC_DEX               51
 #define SV_POTION_INC_CON               52
 #define SV_POTION_INC_CHR               53
-/* xxx */
+#define SV_POTION_MIMICRY_X             54
 #define SV_POTION_AUGMENTATION          55
 #define SV_POTION_ENLIGHTENMENT         56
 #define SV_POTION_STAR_ENLIGHTENMENT    57
@@ -3976,6 +3976,10 @@
 
 #define TRAP_NASTY212                     1069
 #define TRAP_NASTY213                     1070
+
+#define TRAP_OF_MIMICRY_I                 1071
+#define TRAP_OF_MIMICRY_II                1072
+#define TRAP_OF_MIMICRY_III               1073
 
 /*** General index values ***/
 

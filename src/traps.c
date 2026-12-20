@@ -13391,6 +13391,112 @@ bool player_activate_trap_type(s16b y, s16b x, object_type *i_ptr, s16b item)
 
 		break;
 
+		/* mimicry traps (turn you into a random mimicry form) --Amy */
+	case TRAP_OF_MIMICRY_I:
+		{
+
+			if (!p_ptr->nastytrap3) t_info[trap].ident = TRUE;
+
+			cmsg_print(TERM_VIOLET, "You feel a change coming over you.");
+
+			s32b mimic;
+			int level = 1;
+			if (dun_level > 0) level += dun_level; 
+			call_lua("find_random_mimic_shape", "(d,d)", "d", level, FALSE, &mimic);
+			set_mimic(50, mimic, p_ptr->lev);
+
+			/* If we're on a floor or on a door, place a new trap */
+			if ((item == -1) || (item == -2))
+			{
+				place_trap(y, x);
+				if (player_has_los_bold(y, x))
+				{
+					note_spot(y, x);
+					lite_spot(y, x);
+				}
+			}
+			else
+			{
+				/* Re-trap the chest */
+				place_trap(y, x);
+			}
+			msg_print("You hear a noise, and then its echo.");
+
+			ident = FALSE;
+			if (!p_ptr->nastytrap3) msg_print("You identified that trap as Trap of Mimicry.");
+		}
+		break;
+
+	case TRAP_OF_MIMICRY_II:
+		{
+
+			if (!p_ptr->nastytrap3) t_info[trap].ident = TRUE;
+
+			cmsg_print(TERM_VIOLET, "You feel a change coming over you.");
+
+			s32b mimic;
+			int level = 1;
+			if (dun_level > 0) level += dun_level; 
+			call_lua("find_random_mimic_shape", "(d,d)", "d", level, FALSE, &mimic);
+			set_mimic(100, mimic, p_ptr->lev);
+
+			/* If we're on a floor or on a door, place a new trap */
+			if ((item == -1) || (item == -2))
+			{
+				place_trap(y, x);
+				if (player_has_los_bold(y, x))
+				{
+					note_spot(y, x);
+					lite_spot(y, x);
+				}
+			}
+			else
+			{
+				/* Re-trap the chest */
+				place_trap(y, x);
+			}
+			msg_print("You hear a noise, and then its echo.");
+
+			ident = FALSE;
+			if (!p_ptr->nastytrap3) msg_print("You identified that trap as Trap of Greater Mimicry.");
+		}
+		break;
+
+	case TRAP_OF_MIMICRY_III:
+		{
+
+			if (!p_ptr->nastytrap3) t_info[trap].ident = TRUE;
+
+			cmsg_print(TERM_VIOLET, "You feel a change coming over you.");
+
+			s32b mimic;
+			int level = 1;
+			if (dun_level > 0) level += dun_level; 
+			call_lua("find_random_mimic_shape", "(d,d)", "d", level, FALSE, &mimic);
+			set_mimic(200, mimic, p_ptr->lev);
+
+			/* If we're on a floor or on a door, place a new trap */
+			if ((item == -1) || (item == -2))
+			{
+				place_trap(y, x);
+				if (player_has_los_bold(y, x))
+				{
+					note_spot(y, x);
+					lite_spot(y, x);
+				}
+			}
+			else
+			{
+				/* Re-trap the chest */
+				place_trap(y, x);
+			}
+			msg_print("You hear a noise, and then its echo.");
+
+			ident = FALSE;
+			if (!p_ptr->nastytrap3) msg_print("You identified that trap as Trap of Ultimate Mimicry.");
+		}
+		break;
+
 		/* abomination traps (turn you into a bad mimicry form) --Amy */
 	case TRAP_OF_ABOMINATION_I:
 		{
@@ -13404,7 +13510,8 @@ bool player_activate_trap_type(s16b y, s16b x, object_type *i_ptr, s16b item)
 			if (magik(60 - mimicsavechance))
 			{
 				cmsg_print(TERM_VIOLET, "You feel the dark powers twisting your body!");
-				set_mimic(50, resolve_mimic_name("Abomination"), 50);
+
+				set_mimic(50, resolve_mimic_name("Abomination"), p_ptr->lev);
 			}
 			else
 			{
@@ -13425,7 +13532,7 @@ bool player_activate_trap_type(s16b y, s16b x, object_type *i_ptr, s16b item)
 			if (magik(60 - mimicsavechance))
 			{
 				cmsg_print(TERM_VIOLET, "You feel the dark powers twisting your body!");
-				set_mimic(250, resolve_mimic_name("Abomination"), 50);
+				set_mimic(250, resolve_mimic_name("Abomination"), p_ptr->lev);
 			}
 			else
 			{
@@ -13446,7 +13553,7 @@ bool player_activate_trap_type(s16b y, s16b x, object_type *i_ptr, s16b item)
 			if (magik(60 - mimicsavechance))
 			{
 				cmsg_print(TERM_VIOLET, "You feel the dark powers twisting your body!");
-				set_mimic(5000, resolve_mimic_name("Abomination"), 50);
+				set_mimic(5000, resolve_mimic_name("Abomination"), p_ptr->lev);
 			}
 			else
 			{
