@@ -4644,7 +4644,7 @@ void calc_bonuses(bool silent)
 				if (p_ptr->tval_ammo == TV_AMMO_PISTOL || p_ptr->tval_ammo == TV_AMMO_RIFLE || p_ptr->tval_ammo == TV_AMMO_SHOTGUN || p_ptr->tval_ammo == TV_AMMO_SMG || p_ptr->tval_ammo == TV_AMMO_ASSAULT) p_ptr->xtra_might += get_skill(archery) / 25;
 				break;
 			case SKILL_BOOMERANG:
-				p_ptr->xtra_might += get_skill(archery) / 10;
+				p_ptr->xtra_might += get_skill(archery) / 20;
 				break;
 			}
 		}
