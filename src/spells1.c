@@ -3126,7 +3126,7 @@ bool dec_stat(int stat, int amount, int mode)
 	same = (cur == max);
 
 	/* Damage "current" value */
-	if (cur > 3)
+	if (cur > -50)
 	{
 		/* Handle "low" values */
 		if (cur <= 18)
@@ -3162,7 +3162,7 @@ bool dec_stat(int stat, int amount, int mode)
 		}
 
 		/* Prevent illegal values */
-		if (cur < 3) cur = 3;
+		if (cur < -50) cur = -50;
 
 		/* Something happened */
 		if (cur != p_ptr->stat_cur[stat]) res = TRUE;
@@ -9471,7 +9471,7 @@ static bool project_p(int who, int r, int y, int x, int dam, int typ, int a_rad,
 						msg_format("You're not as %s as you used to be...", act);
 
 						p_ptr->stat_cur[k] = (p_ptr->stat_cur[k] * 3) / 4;
-						if (p_ptr->stat_cur[k] < 3) p_ptr->stat_cur[k] = 3;
+						if (p_ptr->stat_cur[k] < -50) p_ptr->stat_cur[k] = -50;
 						p_ptr->update |= (PU_BONUS);
 						break;
 					}
@@ -9483,7 +9483,7 @@ static bool project_p(int who, int r, int y, int x, int dam, int typ, int a_rad,
 						for (k = 0; k < 6; k++)
 						{
 							p_ptr->stat_cur[k] = (p_ptr->stat_cur[k] * 3) / 4;
-							if (p_ptr->stat_cur[k] < 3) p_ptr->stat_cur[k] = 3;
+							if (p_ptr->stat_cur[k] < -50) p_ptr->stat_cur[k] = -50;
 						}
 						p_ptr->update |= (PU_BONUS);
 						break;

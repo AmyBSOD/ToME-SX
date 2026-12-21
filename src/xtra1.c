@@ -3880,7 +3880,6 @@ void calc_bonuses(bool silent)
 	{
 		int top, use, ind;
 
-
 		/* Extract the new "stat_use" value for the stat */
 		top = modify_stat_value(p_ptr->stat_max[i], p_ptr->stat_add[i]);
 
@@ -3900,6 +3899,9 @@ void calc_bonuses(bool silent)
 		/* Extract the new "stat_use" value for the stat */
 		use = modify_stat_value(p_ptr->stat_cur[i], p_ptr->stat_add[i]);
 
+		/* don't fall off the bottom --Amy */
+		if (use < 3) use = 3;
+
 		/* Notice changes */
 		if (p_ptr->stat_use[i] != use)
 		{
@@ -3912,7 +3914,6 @@ void calc_bonuses(bool silent)
 			/* Window stuff */
 			p_ptr->window |= (PW_PLAYER);
 		}
-
 
 		/* Values: 3, 4, ..., 17 */
 		if (use <= 18) ind = (use - 3);

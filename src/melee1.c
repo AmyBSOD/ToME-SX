@@ -1947,7 +1947,7 @@ bool carried_make_attack_normal(int r_idx)
 								msg_format("You're not as %s as you used to be...", act);
 
 								p_ptr->stat_cur[stat] = (p_ptr->stat_cur[stat] * 3) / 4;
-								if (p_ptr->stat_cur[stat] < 3) p_ptr->stat_cur[stat] = 3;
+								if (p_ptr->stat_cur[stat] < -50) p_ptr->stat_cur[stat] = -50;
 								p_ptr->update |= (PU_BONUS);
 								break;
 							}
@@ -1959,7 +1959,7 @@ bool carried_make_attack_normal(int r_idx)
 								for (k = 0; k < 6; k++)
 								{
 									p_ptr->stat_cur[k] = (p_ptr->stat_cur[k] * 3) / 4;
-									if (p_ptr->stat_cur[k] < 3) p_ptr->stat_cur[k] = 3;
+									if (p_ptr->stat_cur[k] < -50) p_ptr->stat_cur[k] = -50;
 								}
 								p_ptr->update |= (PU_BONUS);
 								break;
@@ -4374,7 +4374,7 @@ bool make_attack_normal(int m_idx, byte divis)
 								msg_format("You're not as %s as you used to be...", act);
 
 								p_ptr->stat_cur[stat] = (p_ptr->stat_cur[stat] * 3) / 4;
-								if (p_ptr->stat_cur[stat] < 3) p_ptr->stat_cur[stat] = 3;
+								if (p_ptr->stat_cur[stat] < -50) p_ptr->stat_cur[stat] = -50;
 								p_ptr->update |= (PU_BONUS);
 								break;
 							}
@@ -4386,7 +4386,7 @@ bool make_attack_normal(int m_idx, byte divis)
 								for (k = 0; k < 6; k++)
 								{
 									p_ptr->stat_cur[k] = (p_ptr->stat_cur[k] * 3) / 4;
-									if (p_ptr->stat_cur[k] < 3) p_ptr->stat_cur[k] = 3;
+									if (p_ptr->stat_cur[k] < -50) p_ptr->stat_cur[k] = -50;
 								}
 								p_ptr->update |= (PU_BONUS);
 								break;
