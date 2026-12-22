@@ -3642,7 +3642,25 @@ R:k:-5000:-100:Magic
 R:k:-5000:-100:Combat
 R:k:-5000:-100:Weaponmastery
 
-R:N:42:Ice-Dwarf
+R:N:42:Titan
+R:D:Giant-sized humanoids, very resilient to damage and very strong,
+R:D:but not too terribly bright.
+R:S:8:-9:0:-10:8:0:-2
+R:K:0:0:0:0:0:10:0:0
+R:P:12:150:0:16
+R:M:255:70:72:6:100:25:66:4:100:20
+R:E:1:1:1:2:1:1
+R:R:1:0
+R:F:RES_DMG | RAPID_HUNGER | AGGRAVATE
+R:R:1:-5
+R:F:SPELL
+R:R:1:-1
+R:F:MANA
+R:C:Warrior | Archer | Mage | Rogue | Priest | Loremaster
+R:k:+2500:+200:Spirituality
+R:k:-2500:-200:Magic
+
+R:N:43:Ice-Dwarf
 R:D:They inhabit the cold northern regions of the world, they are very strong
 R:D:Miners and fighters of legend. These Dwarves stayed in the north since before the eldar
 R:D:came.They are stronger than normal dwarves.
@@ -3707,7 +3725,7 @@ S:K:0:0:0:0:0:0:0:0
 S:P:0:0:0
 S:M:0:0:0:0:0:0:0:0:0:0
 S:E:0:0:0:0:0:0
-S:A:Human | Half-Elf | Elf | Hobbit | Gnome | Dwarf | 
+S:A:Human | Half-Elf | Elf | Hobbit | Gnome | Dwarf | Titan | 
 S:A:Orc | Troll | Dunadan | High-Elf | Half-Ogre | Beorning | 
 S:A:Kobold | Petty-Dwarf | Dark-Elf | Ent | RohanKnight | Thunderlord | 
 S:A:DeathMold | Yeek | Wood-Elf | Maia | Ancipital | Dolgsman | Nomad | 
@@ -3725,7 +3743,7 @@ S:K:0:0:0:0:0:0:0:0
 S:P:0:0:0
 S:M:0:0:0:0:0:0:0:0:0:0
 S:E:0:0:0:0:0:0
-S:A:Human | Half-Elf | Elf | Hobbit | Gnome | Dwarf | 
+S:A:Human | Half-Elf | Elf | Hobbit | Gnome | Dwarf | Titan | 
 S:A:Orc | Troll | Dunadan | High-Elf | Half-Ogre | Beorning | 
 S:A:Kobold | Petty-Dwarf | Dark-Elf | Ent | RohanKnight | Thunderlord | 
 S:A:DeathMold | Yeek | Wood-Elf | Maia | Ancipital | Dolgsman | Nomad | 
@@ -3743,7 +3761,7 @@ S:K:2:8:7:2:2:7:-5:-2
 S:P:-4:80:3
 S:M:50:15:0:0:-10:-5:0:0:-10:-5
 S:E:0:0:0:0:0:0
-S:A:Human | Half-Elf | Elf | Hobbit | Gnome | Dwarf | 
+S:A:Human | Half-Elf | Elf | Hobbit | Gnome | Dwarf | Titan | 
 S:A:Orc | Troll | Dunadan | High-Elf | Half-Ogre | Beorning | 
 S:A:Kobold | Petty-Dwarf | Dark-Elf | Ent | RohanKnight | Thunderlord | 
 S:A:DeathMold | Yeek | Wood-Elf | Maia | Ancipital | Dolgsman | Nomad | 
@@ -3771,7 +3789,7 @@ S:K:-5:-5:5:-1:-1:8:8:0
 S:P:0:45:1
 S:M:50:15:0:0:-10:-5:0:0:-10:-5
 S:E:0:0:0:0:0:0
-S:A:Human | Half-Elf | Elf | Hobbit | Gnome | Dwarf | 
+S:A:Human | Half-Elf | Elf | Hobbit | Gnome | Dwarf | Titan | 
 S:A:Orc | Troll | Dunadan | High-Elf | Half-Ogre | Beorning | 
 S:A:Kobold | Petty-Dwarf | Dark-Elf | Ent | RohanKnight | Thunderlord | 
 S:A:DeathMold | Yeek | Wood-Elf | Maia | Ancipital | Dolgsman | Nomad | 
@@ -3800,7 +3818,7 @@ S:K:-2:-2:5:-1:-1:2:5:0
 S:P:3:45:1
 S:M:50:15:0:0:0:0:0:0:0:0
 S:E:0:0:0:0:0:0
-S:A:Human | Half-Elf | Elf | Hobbit | Gnome | Dwarf | 
+S:A:Human | Half-Elf | Elf | Hobbit | Gnome | Dwarf | Titan | 
 S:A:Orc | Troll | Dunadan | High-Elf | Half-Ogre | Beorning | 
 S:A:Kobold | Petty-Dwarf | Dark-Elf | Ent | RohanKnight | Thunderlord | 
 S:A:DeathMold | Yeek | Wood-Elf | Maia | Ancipital | Dolgsman | Nomad | 
@@ -3830,7 +3848,7 @@ S:K:-2:-10:2:-2:0:1:12:5
 S:P:1:25:0
 S:M:0:0:0:0:0:0:0:0:0:0
 S:E:0:0:0:0:0:0
-S:A:Human | Half-Elf | Elf | Hobbit | Gnome | Dwarf | 
+S:A:Human | Half-Elf | Elf | Hobbit | Gnome | Dwarf | Titan | 
 S:A:Orc | Troll | Dunadan | High-Elf | Half-Ogre | Beorning | 
 S:A:Kobold | Petty-Dwarf | Dark-Elf | Ent | RohanKnight | Thunderlord | 
 S:A:DeathMold | Yeek | Wood-Elf | Maia | Ancipital | Dolgsman | Nomad | 
@@ -3855,7 +3873,7 @@ S:K:5:10:5:3:4:10:-5:-5
 S:P:-3:20:1
 S:M:0:0:0:0:0:0:0:0:0:0
 S:E:0:0:0:0:0:0
-S:A:Human | Half-Elf | Elf | Hobbit | Gnome | Dwarf | 
+S:A:Human | Half-Elf | Elf | Hobbit | Gnome | Dwarf | Titan | 
 S:A:Orc | Troll | Dunadan | High-Elf | Half-Ogre | Beorning | 
 S:A:Kobold | Petty-Dwarf | Dark-Elf | Ent | RohanKnight | Thunderlord | 
 S:A:DeathMold | Yeek | Wood-Elf | Maia | Ancipital | Dolgsman | Nomad | 
@@ -3880,7 +3898,7 @@ S:E:0:0:0:0:0:0
 S:G:ASTRAL | NO_SUBRACE_CHANGE
 S:R:1:0
 S:F:SEE_INVIS
-S:A:Human | Half-Elf | Elf | Hobbit | Gnome | Dwarf | 
+S:A:Human | Half-Elf | Elf | Hobbit | Gnome | Dwarf | Titan | 
 S:A:Orc | Troll | Dunadan | High-Elf | Half-Ogre | Beorning | 
 S:A:Kobold | Petty-Dwarf | Dark-Elf | Ent | RohanKnight | Thunderlord | 
 S:A:DeathMold | Yeek | Wood-Elf | Maia | Ancipital | Dolgsman | Nomad | 
@@ -3908,7 +3926,7 @@ S:P:0:20:0
 S:M:0:0:0:0:0:0:0:0:0:0
 S:E:0:0:0:0:0:0
 S:G:CORRUPT | NO_SUBRACE_CHANGE
-S:A:Human | Half-Elf | Elf | Hobbit | Gnome | Dwarf | 
+S:A:Human | Half-Elf | Elf | Hobbit | Gnome | Dwarf | Titan | 
 S:A:Orc | Troll | Dunadan | High-Elf | Half-Ogre | Beorning | 
 S:A:Kobold | Petty-Dwarf | Dark-Elf | Ent | RohanKnight | Thunderlord | 
 S:A:DeathMold | Yeek | Wood-Elf | Maia | Ancipital | Dolgsman | Nomad | 
@@ -3925,7 +3943,7 @@ S:P:10:75:0
 S:M:0:0:0:0:0:0:0:0:0:0
 S:E:0:0:0:0:0:0
 S:G:NO_SUBRACE_CHANGE
-S:A:Human | Half-Elf | Elf | Hobbit | Gnome | Dwarf | 
+S:A:Human | Half-Elf | Elf | Hobbit | Gnome | Dwarf | Titan | 
 S:A:Orc | Troll | Dunadan | High-Elf | Half-Ogre | Beorning | 
 S:A:Kobold | Petty-Dwarf | Dark-Elf | Ent | RohanKnight | Thunderlord | 
 S:A:DeathMold | Yeek | Wood-Elf | Maia | Ancipital | Dolgsman | Nomad | 
@@ -3966,7 +3984,7 @@ S:R:45:2
 S:F:LUCK |
 S:R:50:2
 S:F:LUCK |
-S:A:Human | Half-Elf | Elf | Hobbit | Gnome | Dwarf | 
+S:A:Human | Half-Elf | Elf | Hobbit | Gnome | Dwarf | Titan | 
 S:A:Orc | Troll | Dunadan | High-Elf | Half-Ogre | Beorning | 
 S:A:Kobold | Petty-Dwarf | Dark-Elf | Ent | RohanKnight | Thunderlord | 
 S:A:DeathMold | Yeek | Wood-Elf | Maia | Ancipital | Dolgsman | Nomad | 
@@ -3983,7 +4001,7 @@ S:K:5:10:5:3:4:10:-5:-10
 S:P:0:125:0
 R:M:10000:5000:72:6:180:25:66:4:150:20
 R:E:1:1:1:2:1:1
-S:A:Human | Half-Elf | Elf | Hobbit | Gnome | Dwarf | 
+S:A:Human | Half-Elf | Elf | Hobbit | Gnome | Dwarf | Titan | 
 S:A:Orc | Troll | Dunadan | High-Elf | Half-Ogre | Beorning | 
 S:A:Kobold | Petty-Dwarf | Dark-Elf | Ent | RohanKnight | Thunderlord | 
 S:A:DeathMold | Yeek | Wood-Elf | Maia | Ancipital | Dolgsman | Nomad | 
