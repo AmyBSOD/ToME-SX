@@ -1780,7 +1780,10 @@ struct player_type
 	s16b tim_rapidfire;     /* Timed rapidfire */
 	s16b tim_bombsquad;     /* Timed bombsquad */
 	s16b tim_dancing;       /* Timed dancing */
+	s16b tim_cheatsheet;       /* Timed dancing */
 	s16b am_dancing;        /* Bonus from dancing */
+	s16b tim_codeediting;   /* Timed code editing */
+	s16b am_codeediting;    /* Bonus from code editing */
 	s16b tim_manavoid;      /* Timed manavoid */
 	s16b tim_dragonblood_fire;      /* Timed fire immunity */
 	s16b tim_dragonblood_cold;      /* Timed cold immunity */
@@ -4772,8 +4775,8 @@ struct spell_type
 {
 	cptr name;                      /* Name */
 	byte skill_level;               /* Required level (to learn) */
-	s16b mana;			/* Required mana at lvl 1 */
-	s16b mana_max;			/* Required mana at max lvl */
+	s32b mana;			/* Required mana at lvl 1 */
+	s32b mana_max;			/* Required mana at max lvl */
 	s16b fail;			/* Minimum chance of failure */
 	s16b level;                     /* Spell level(0 = not learnt) */
 };

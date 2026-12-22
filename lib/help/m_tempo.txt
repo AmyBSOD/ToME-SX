@@ -15,7 +15,7 @@ temporal school spells.
 
 
 #####sTemporal Spells
-There are four spells available for the temporal school. These Spells are:
+There are various spells available for the temporal school. These Spells are:
 1. [[[[[sMagelock] (school level 1)
    Magically locks a door.
    At spell level 30 it creates a glyph of warding.
@@ -32,6 +32,12 @@ There are four spells available for the temporal school. These Spells are:
    At spell level 15 it also may lock them in a time bubble for some turns.
 #####v   Your Temporal and Conveyance skills must have reached a combined average level 
 #####v   of 30 in order to cast this spell.
+5. [[[[[sSwitcheroo] (Level 50)
+   Cures all nasty trap effects whose level isn't higher than the 
+   current dungeon level.
+#####v   Your Prayer and Temporal skills must have reached a combined 
+#####v   average level of 1 in order to cast this spell, and you must be
+#####v   worshipping DarkGod.
 
 #####GNature spells that can be cast with Temporal skill
 

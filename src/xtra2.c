@@ -3864,6 +3864,58 @@ bool set_tim_repelling(int v)
 }
 
 /*
+ * Set "p_ptr->tim_cheatsheet", notice observable changes
+ */
+bool set_tim_cheatsheet(int v)
+{
+	bool notice = FALSE;
+
+	/* Hack -- Force good values */
+	v = (v > 10000) ? 10000 : (v < 0) ? 0 : v;
+
+	/* Open */
+	if (v)
+	{
+		if (!p_ptr->tim_cheatsheet)
+		{
+			msg_print("You start peeking at the cheat sheet!");
+			notice = TRUE;
+		}
+	}
+
+	/* Shut */
+	else
+	{
+		if (p_ptr->tim_cheatsheet)
+		{
+			msg_print("Someone takes the cheat sheet away from you.");
+			notice = TRUE;
+		}
+	}
+
+	/* Use the value */
+	p_ptr->tim_cheatsheet = v;
+
+	/* Nothing to notice */
+	if (!notice) return (FALSE);
+
+	/* Disturb */
+	if (disturb_state && !p_ptr->nastytrap160) disturb(0, 0);
+
+	/* Recalculate bonuses */
+	p_ptr->update |= (PU_BONUS);
+
+	/* Update the monsters */
+	p_ptr->update |= (PU_MONSTERS);
+
+	/* Handle stuff */
+	handle_stuff();
+
+	/* Result */
+	return (TRUE);
+}
+
+/*
  * Set "p_ptr->tim_dancing", notice observable changes
  */
 bool set_tim_dancing(int v, int dancebonus)
@@ -3906,6 +3958,63 @@ bool set_tim_dancing(int v, int dancebonus)
 
 	/* Recalculate bonuses */
 	p_ptr->update |= (PU_BONUS);
+
+	/* Update the monsters */
+	p_ptr->update |= (PU_MONSTERS);
+
+	/* Handle stuff */
+	handle_stuff();
+
+	/* Result */
+	return (TRUE);
+}
+
+/*
+ * Set "p_ptr->tim_codeediting", notice observable changes
+ */
+bool set_tim_codeediting(int v, int codeeditbonus)
+{
+	bool notice = FALSE;
+
+	/* Hack -- Force good values */
+	v = (v > 10000) ? 10000 : (v < 0) ? 0 : v;
+
+	/* Open */
+	if (v)
+	{
+		if (!p_ptr->tim_codeediting)
+		{
+			msg_print("You edit the code of the game to your advantage.");
+			notice = TRUE;
+		}
+		p_ptr->am_codeediting = codeeditbonus;
+	}
+
+	/* Shut */
+	else
+	{
+		if (p_ptr->tim_codeediting)
+		{
+			msg_print("The administrator nullifies your changes to the code.");
+			notice = TRUE;
+		}
+		p_ptr->am_codeediting = 0;
+	}
+
+	/* Use the value */
+	p_ptr->tim_codeediting = v;
+
+	/* Nothing to notice */
+	if (!notice) return (FALSE);
+
+	/* Disturb */
+	if (disturb_state && !p_ptr->nastytrap160) disturb(0, 0);
+
+	/* Recalculate bonuses */
+	p_ptr->update |= (PU_BONUS);
+
+	/* Recalculate HP */
+	p_ptr->update |= (PU_HP);
 
 	/* Update the monsters */
 	p_ptr->update |= (PU_MONSTERS);
@@ -7432,6 +7541,16 @@ bool mon_take_hit(int m_idx, int dam, bool *fear, cptr note)
 
 			if (!inc) inc = 1;
 			inc_piety(GOD_LORIEN, inc);
+		}
+
+		/* DarkGod likes it if you kill unique monsters */
+		if (r_ptr->flags1 & RF1_UNIQUE)
+		{
+			int inc = m_ptr->level * 10;
+			PRAY_GOD(GOD_DARKGOD) inc = m_ptr->level * 12;
+
+			if (inc < 10) inc = 10;
+			inc_piety(GOD_DARKGOD, inc);
 		}
 
 		/* Nessa really likes it if you kill eldritch horrors */

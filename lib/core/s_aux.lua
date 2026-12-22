@@ -129,7 +129,7 @@ function get_level_school(s, max, min)
 	end
 
 	for index, sch in __spell_school[s] do
-		local r, s, p, ok = 0, 0, 0, 0
+		local r, s, dkg, p, ok = 0, 0, 0, 0
 
 		-- Does it require we worship a specific god?
 		if __schools[sch].god then
@@ -152,6 +152,7 @@ function get_level_school(s, max, min)
 		-- Are we under sorcery effect ?
 		if __schools[sch].sorcery then
 			s = s_info[SKILL_SORCERY + 1].value
+			if (player.pgod == GOD_DARKGOD) then dkg = (s_info[SKILL_PRAY + 1].value / 2) end
 		end
 
 		-- Are we affected by spell power ?
@@ -170,6 +171,7 @@ function get_level_school(s, max, min)
 		ok = r
 		if ok < s then ok = s end
 		if ok < p then ok = p end
+		if ok < dkg then ok = dkg end
 
 		-- Do we need to add a special bonus ?
 		if __schools[sch].bonus_level then

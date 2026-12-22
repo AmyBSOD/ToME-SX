@@ -7269,6 +7269,26 @@ extern bool set_tim_bombsquad(int v);
  */
 extern bool set_tim_dancing(int v, int dancebonus);
 
+/** @fn set_tim_codeediting(int v, int codeeditbonus)
+ * @brief Player has timed code editing.\n
+ * @param v Number \n time remaining until effect expires
+ * (must be in the range 0 to 10,000)
+ * @brief Time remaining
+ * @return Boolean \n TRUE if player notices the effect, otherwise FALSE.
+ * @note (see file xtra2.c)
+ */
+extern bool set_tim_codeediting(int v, int codeeditbonus);
+
+/** @fn set_tim_cheatsheet(int v)
+ * @brief Player has timed cheat sheet.\n
+ * @param v Number \n time remaining until effect expires
+ * (must be in the range 0 to 10,000)
+ * @brief Time remaining
+ * @return Boolean \n TRUE if player notices the effect, otherwise FALSE.
+ * @note (see file xtra2.c)
+ */
+extern bool set_tim_cheatsheet(int v);
+
 /** @fn set_tim_manavoid(int v)
  * @brief Player has timed manavoid.\n
  * @param v Number \n time remaining until effect expires
@@ -7585,6 +7605,10 @@ extern void apply_flags(u32b f1, u32b f2, u32b f3, u32b f4, u32b f5, u32b f6, u3
 extern bool set_tim_thunder(int v, int p1, int p2);
 
 extern bool set_tim_ttempest(int v, int p1, int p2);
+
+extern void cure_nasty_traps(void);
+
+extern void toggle_ironman_rooms(void);
 
 /** @fn set_tim_breath(int v, bool magical)
  * @brief Player has timed magic/water breath.\n
@@ -8041,6 +8065,9 @@ extern bool dead_ends;
 
 /** @def GOD_LORIEN */
 #define GOD_LORIEN	     18
+
+/** @def GOD_DARKGOD */
+#define GOD_DARKGOD	     19
 
 /** @} */
 

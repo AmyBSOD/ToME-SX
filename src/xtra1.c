@@ -2142,13 +2142,13 @@ void calc_hitpoints(void)
 		monster_race *r_ptr = &r_info[p_ptr->body_monster];
 		u32b rhp = maxroll(r_ptr->hdice, r_ptr->hside);
 
+		/* Amy edit: it's ridiculous if you can have five-digit HP by incarnating into Ingeborg's body... */
+		if (rhp > 2000) rhp = 2000;
+
 		/* Adjust the hp with the possession skill */
 		rhp = (rhp * (20 + get_skill_scale(SKILL_POSSESSION, 40))) / 100;
 
 		mhp = (rhp + sroot(rhp) + mhp) / 3;
-
-		/* Amy edit: it's ridiculous if you can have five-digit HP by incarnating into Ingeborg's body... */
-		if (mhp > 2000) mhp = 2000;
 
 		/* don't forget to calculate Melkor max HP sacrifices!!! --Amy */
 		GOD(GOD_MELKOR)
@@ -2176,6 +2176,10 @@ void calc_hitpoints(void)
 	else
 	{
 		mhp += mhp * p_ptr->to_l / 10;
+	}
+
+	if (p_ptr->tim_codeediting) {
+		mhp += mhp * p_ptr->am_codeediting / 100;
 	}
 
 	/* HACK - being undead means less DP */
@@ -3038,6 +3042,73 @@ void calc_gods()
 	PRAY_GOD(GOD_NESSA)
 	{
 		if (p_ptr->grace >= 25000) p_ptr->free_act = TRUE;
+	}
+
+	/* DarkGod grants boosts to martial arts, searching and perception */
+	GOD(GOD_DARKGOD)
+	{
+		if (p_ptr->grace >= 5000) p_ptr->martial_bonus += 1;
+		if (p_ptr->grace >= 10000) p_ptr->martial_bonus += 1;
+		if (p_ptr->grace >= 15000) p_ptr->martial_bonus += 1;
+		if (p_ptr->grace >= 20000) p_ptr->martial_bonus += 1;
+		if (p_ptr->grace >= 25000) p_ptr->martial_bonus += 1;
+		if (p_ptr->grace >= 30000) p_ptr->martial_bonus += 1;
+		if (p_ptr->grace >= 35000) p_ptr->martial_bonus += 1;
+		if (p_ptr->grace >= 40000) p_ptr->martial_bonus += 1;
+		if (p_ptr->grace >= 45000) p_ptr->martial_bonus += 1;
+		if (p_ptr->grace >= 50000) p_ptr->martial_bonus += 1;
+		if (p_ptr->grace >= 55000) p_ptr->martial_bonus += 1;
+		if (p_ptr->grace >= 60000) p_ptr->martial_bonus += 1;
+		if (p_ptr->grace >= 65000) p_ptr->martial_bonus += 1;
+		if (p_ptr->grace >= 70000) p_ptr->martial_bonus += 1;
+		if (p_ptr->grace >= 75000) p_ptr->martial_bonus += 1;
+		if (p_ptr->grace >= 80000) p_ptr->martial_bonus += 1;
+		if (p_ptr->grace >= 85000) p_ptr->martial_bonus += 1;
+		if (p_ptr->grace >= 90000) p_ptr->martial_bonus += 1;
+		if (p_ptr->grace >= 95000) p_ptr->martial_bonus += 1;
+		if (p_ptr->grace >= 100000) p_ptr->martial_bonus += 1;
+
+		if (p_ptr->grace >= 10000) {
+			p_ptr->skill_fos += 1;
+			p_ptr->skill_srh += 1;
+		}
+		if (p_ptr->grace >= 20000) {
+			p_ptr->skill_fos += 1;
+			p_ptr->skill_srh += 1;
+		}
+		if (p_ptr->grace >= 30000) {
+			p_ptr->skill_fos += 1;
+			p_ptr->skill_srh += 1;
+		}
+		if (p_ptr->grace >= 40000) {
+			p_ptr->skill_fos += 1;
+			p_ptr->skill_srh += 1;
+		}
+		if (p_ptr->grace >= 50000) {
+			p_ptr->skill_fos += 1;
+			p_ptr->skill_srh += 1;
+		}
+		if (p_ptr->grace >= 60000) {
+			p_ptr->skill_fos += 1;
+			p_ptr->skill_srh += 1;
+		}
+		if (p_ptr->grace >= 70000) {
+			p_ptr->skill_fos += 1;
+			p_ptr->skill_srh += 1;
+		}
+		if (p_ptr->grace >= 80000) {
+			p_ptr->skill_fos += 1;
+			p_ptr->skill_srh += 1;
+		}
+		if (p_ptr->grace >= 90000) {
+			p_ptr->skill_fos += 1;
+			p_ptr->skill_srh += 1;
+		}
+		if (p_ptr->grace >= 100000) {
+			p_ptr->skill_fos += 1;
+			p_ptr->skill_srh += 1;
+		}
+
 	}
 
 	/* Lorien grants free action and a few resists */
@@ -4315,6 +4386,16 @@ void calc_bonuses(bool silent)
 	{
 		p_ptr->to_h_ranged += 5;
 		p_ptr->to_d_ranged += 5;
+	}
+
+	if (p_ptr->tim_codeediting)
+	{
+		p_ptr->to_h += p_ptr->am_codeediting;
+		p_ptr->to_d += p_ptr->am_codeediting;
+		p_ptr->to_a += p_ptr->am_codeediting;
+		p_ptr->dis_to_h += p_ptr->am_codeediting;
+		p_ptr->dis_to_d += p_ptr->am_codeediting;
+		p_ptr->dis_to_a += p_ptr->am_codeediting;
 	}
 
 	if (p_ptr->tim_sniper)

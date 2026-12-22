@@ -8871,6 +8871,31 @@ bool destroy_traps_touch_nasty(void)
 	return (project(0, 1, p_ptr->py, p_ptr->px, 0, GF_KILL_TRAP_NASTY, flg));
 }
 
+void id_trap_touch(void)
+{
+	int y, x;
+	cave_type *c_ptr;
+
+	/* Search the nearby grids, which are always in bounds */
+	for (y = (p_ptr->py - 1); y <= (p_ptr->py + 1); y++)
+	{
+		for (x = (p_ptr->px - 1); x <= (p_ptr->px + 1); x++)
+		{
+			/* Access the grid */
+			c_ptr = &cave[y][x];
+
+			/* Is there an unknown trap on that tile? */
+			if ((c_ptr->t_idx != 0) && !(t_info[c_ptr->t_idx].ident))
+			{
+				t_info[c_ptr->t_idx].ident = TRUE;
+				msg_format("You identified a trap of type %s.", t_name + t_info[c_ptr->t_idx].name);
+
+				return;
+			}
+		}
+	}
+}
+
 bool destroy_traps_touch(void)
 {
 	int flg = PROJECT_GRID | PROJECT_ITEM | PROJECT_HIDE;

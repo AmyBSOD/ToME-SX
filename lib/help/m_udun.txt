@@ -21,7 +21,7 @@ There are several spells available for the Udun school. These spells are:
    Drains the mana contained in wands, staves and rods to increase yours.
 #####v   Your Udun and Mana skills must have reached a combined average level 
 #####v   of 1 in order to cast this spell.
-2. [[[[[sNerve Poison] (dual school level 20)
+2. [[[[[DNerve Poison] (dual school level 20)
    Fires a ball of nerve gas at the enemy.
 #####v   Your Udun and Hell skills must have reached a combined average level 
 #####v   of 20 in order to cast this spell.

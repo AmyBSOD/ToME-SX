@@ -14,7 +14,7 @@ level. E.g. if the skill "Spirituality: Prayer" is at level 12, you can cast
 up to level 4 mind school spells.
 
 #####sMind Spells
-There are five spells available for the mind school. These spells are:
+There are various spells available for the mind school. These spells are:
 1. [[[[[sCharm] (school level 1)
    Tries to manipulate the mind of a monster to make it friendly.
    At spell level 15 it turns into a ball.
@@ -32,6 +32,11 @@ There are five spells available for the mind school. These spells are:
 5. [[[[[sMind Bolt] (school level 25)
    Shoots a mind wave from your brain.
    Sometimes it can blast through its first target.
+6. [[[[[sIdentify Trap] (Level 40)
+   Identifies an adjacent trap on the ground.
+#####v   Your Prayer and Mind skills must have reached a combined 
+#####v   average level of 1 in order to cast this spell, and you must be
+#####v   worshipping DarkGod.
 
 #####GFire spells that can be cast with Mind skill
 

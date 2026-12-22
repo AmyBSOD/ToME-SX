@@ -49,3 +49,4 @@ your wisdom.
 16.*****g_vaire.txt*0[Vaire] - the Goddess of History.
 17.*****g_nessa.txt*0[Nessa] - the Goddess of Speed and Joy.
 18.*****g_lorien.txt*0[Lorien] - the God of Sleep.
+19.*****g_darkgo.txt*0[DarkGod - the God of Cheating.

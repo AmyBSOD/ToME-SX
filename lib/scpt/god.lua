@@ -133,6 +133,8 @@ add_quest
 						god_quest.relic_num = 26
 					elseif player.pgod == GOD_LORIEN then
 						god_quest.relic_num = 27
+					elseif player.pgod == GOD_DARKGOD then
+						god_quest.relic_num = 28
 					end
 
 					-- This var will need resetting
@@ -989,6 +991,55 @@ function set_god_dungeon_attributes()
 		dungeon(god_quest.DUNGEON_GOD).rules[1].mflags3 = bor(RF3_NO_SLEEP, RF3_DEMON)
 		dungeon(god_quest.DUNGEON_GOD).rules[1].mflags4 = bor(RF4_BR_FIRE)
 		dungeon(god_quest.DUNGEON_GOD).rules[1].mflags5 = bor(RF5_BA_FIRE)
+
+		dungeon(god_quest.DUNGEON_GOD).rules[2].mode = 0
+		dungeon(god_quest.DUNGEON_GOD).rules[2].percent = 5
+
+	elseif player.pgod == GOD_DARKGOD then
+
+		-- pleasant
+		dungeon(god_quest.DUNGEON_GOD).min_m_alloc_level = 20
+		dungeon(god_quest.DUNGEON_GOD).min_m_alloc_chance = 160
+
+		-- L: grasslands
+		dungeon(god_quest.DUNGEON_GOD).floor1 = 183
+		dungeon(god_quest.DUNGEON_GOD).floor2 = 210
+		dungeon(god_quest.DUNGEON_GOD).floor3 = 217
+		dungeon(god_quest.DUNGEON_GOD).floor_percent1[1] = 85
+		dungeon(god_quest.DUNGEON_GOD).floor_percent2[1] = 10
+		dungeon(god_quest.DUNGEON_GOD).floor_percent3[1] = 5
+
+		-- A: trees, a bit of magma
+		dungeon(god_quest.DUNGEON_GOD).fill_type1 = 50
+		dungeon(god_quest.DUNGEON_GOD).fill_percent1[1] = 90
+		dungeon(god_quest.DUNGEON_GOD).fill_type2 = 87
+		dungeon(god_quest.DUNGEON_GOD).fill_percent2[1] = 10
+		dungeon(god_quest.DUNGEON_GOD).outer_wall = 113
+		dungeon(god_quest.DUNGEON_GOD).inner_wall = 113
+		dungeon(god_quest.DUNGEON_GOD).fill_method = 4
+
+		-- O: diverse
+		dungeon(god_quest.DUNGEON_GOD).objs.treasure = 30
+		dungeon(god_quest.DUNGEON_GOD).objs.combat = 10
+		dungeon(god_quest.DUNGEON_GOD).objs.magic = 25
+		dungeon(god_quest.DUNGEON_GOD).objs.tools = 15
+
+		-- F: quartz and magma
+		dungeon(god_quest.DUNGEON_GOD).flags1 = bor(DF1_ADJUST_LEVEL_2, DF1_NO_RECALL, DF1_CAVE, DF1_CAVERN, DF1_NO_DESTROY)
+		dungeon(god_quest.DUNGEON_GOD).flags2 = bor(DF2_NO_SHAFT, DF2_ADJUST_LEVEL_PLAYER, DF2_NO_GENO, DF2_MAGMA_VEIN)
+
+		-- R: rather diverse
+		dungeon(god_quest.DUNGEON_GOD).rules[1].mode = 3
+		dungeon(god_quest.DUNGEON_GOD).rules[1].percent = 95
+
+		-- M: see above
+		dungeon(god_quest.DUNGEON_GOD).rules[1].mflags1 = bor(RF1_UNIQUE)
+		dungeon(god_quest.DUNGEON_GOD).rules[1].mflags2 = bor(RF2_SMART, RF2_WEIRD_MIND, RF2_DEATH_ORB, RF2_ELDRITCH_HORROR)
+		dungeon(god_quest.DUNGEON_GOD).rules[1].mflags3 = bor(RF3_RES_TELE)
+		dungeon(god_quest.DUNGEON_GOD).rules[1].mflags4 = bor(RF4_MULTIPLY, RF4_ROCKET)
+		dungeon(god_quest.DUNGEON_GOD).rules[1].mflags6 = bor(RF6_HAND_DOOM, RF6_TELE_LEVEL, RF6_S_UNIQUE)
+		dungeon(god_quest.DUNGEON_GOD).rules[1].mflags7 = bor(RF7_NAZGUL)
+		dungeon(god_quest.DUNGEON_GOD).rules[1].mflags14 = bor(RF14_S_RANDOM)
 
 		dungeon(god_quest.DUNGEON_GOD).rules[2].mode = 0
 		dungeon(god_quest.DUNGEON_GOD).rules[2].percent = 5

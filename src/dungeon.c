@@ -2135,6 +2135,7 @@ static void process_world(void)
 			inc_piety(GOD_VAIRE, -100);
 			inc_piety(GOD_NESSA, -100);
 			inc_piety(GOD_LORIEN, -100);
+			inc_piety(GOD_DARKGOD, -100);
 		}
 
 		GOD(GOD_MANWE)
@@ -2257,6 +2258,15 @@ static void process_world(void)
 			dec += 4;
 			if (dec < 1) dec = 1;
 			inc_piety(GOD_LORIEN, -dec);
+		}
+		GOD(GOD_DARKGOD)
+		{
+			int dec = 2 - wisdom_scale(1);
+
+			PRAY_GOD(GOD_DARKGOD)
+			dec += 1;
+			if (dec < 1) dec = 1;
+			inc_piety(GOD_DARKGOD, -dec);
 		}
 		GOD(GOD_AMYBSOD)
 		{
@@ -2736,11 +2746,24 @@ static void process_world(void)
 		(void)set_tim_bombsquad(p_ptr->tim_bombsquad - 1);
 	}
 
+	/* Timed cheat sheet */
+	if (p_ptr->tim_cheatsheet)
+	{
+		(void)set_tim_cheatsheet(p_ptr->tim_cheatsheet - 1);
+	}
+
 	/* Timed dancing */
 	if (p_ptr->tim_dancing)
 	{
 		(void)set_tim_dancing(p_ptr->tim_dancing - 1, p_ptr->am_dancing);
 		if (p_ptr->tim_dancing < 1) p_ptr->am_dancing = 0;
+	}
+
+	/* Timed code editing */
+	if (p_ptr->tim_codeediting)
+	{
+		(void)set_tim_codeediting(p_ptr->tim_codeediting - 1, p_ptr->am_codeediting);
+		if (p_ptr->tim_codeediting < 1) p_ptr->am_codeediting = 0;
 	}
 
 	/* Timed elemlull */

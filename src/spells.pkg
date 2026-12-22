@@ -2134,6 +2134,12 @@ extern bool destroy_doors_touch(void);
  */
 extern bool destroy_traps_touch_nasty(void);
 
+/** @fn id_trap_touch(void)
+ * @brief Identify an adjacent unknown trap.
+ * @note (see file spells2.c)
+ */
+extern void id_trap_touch(void);
+
 /** @fn destroy_traps_touch(void)
  * @brief Destroy all traps adjacent to the player.
  * @return Boolean \n TRUE if player notices, otherwise FALSE.
@@ -2318,13 +2324,13 @@ struct spell_type@school_spell_type
 	 * @brief Number
 	 * @note Required mana at lvl 1 
 	 */
-	s16b mana;
+	s32b mana;
     
 	/** @structvar mana_max
 	 * @brief Number
 	 * @note Required mana at max lvl 
 	 */
-	s16b mana_max;
+	s32b mana_max;
     
 	/** @structvar fail
 	 * @brief Number

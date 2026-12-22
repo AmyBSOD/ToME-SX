@@ -160,6 +160,7 @@ Don't forget you can browse the help from the *****help.hlp*02[Main menu].
 *****/Dindex.txt*68[D]
   *****attack.txt*09[Damage Effects]
   *****r_drkelf.txt*01[Dark Elf]
+  *****g_darkgo.txt*01[DarkGod]
   *****c_pr_drk.txt*01[Dark Priest]
   *****tome_faq.txt*29[Dark grey things are difficult to see]
   *****r_deathm.txt*01[DeathMolds]
@@ -240,6 +241,7 @@ Don't forget you can browse the help from the *****help.hlp*02[Main menu].
     *****g_vaire.txt*02[Vaire]
     *****g_nessa.txt*02[Nessa]
     *****g_lorien.txt*02[Lorien]
+    *****g_darkgo.txt*02[DarkGod]
   *****birth.txt*16[Gold]
 ~~~~~72
 *****/Hindex.txt*72[H]

@@ -14,7 +14,7 @@ the mana school at a level of 1/2 of your prayer level. E.g. if the skill
 spells.
 
 #####sMana Spells
-There are four spells available for the mana school. These spells are:
+There are various spells available for the mana school. These spells are:
 1. [[[[[sManathrust] (school level 1)
    Conjures up mana into a powerful bolt.
    The damage is irresistible and will increase with spell level.
@@ -28,6 +28,12 @@ There are four spells available for the mana school. These spells are:
    At spell level 5 switches to Globe of Invulnerability.
    The spell breaks as soon as a melee, shooting, throwing or magical skill
    action is attempted, and lasts only a short time otherwise.
+5. [[[[[sGOI] (Level 66)
+   Makes you invulnerable for a few turns.
+   Performing a combat action will cancel the effect.
+#####v   Your Prayer and Mana skills must have reached a combined 
+#####v   average level of 1 in order to cast this spell, and you must be
+#####v   worshipping DarkGod.
 
 
 #####GUdun spells that can be cast with Mana skill

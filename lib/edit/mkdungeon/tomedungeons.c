@@ -2563,7 +2563,7 @@ void printRandoms(int lower, int upper, int count)
 
 			} else {
 
-				contnum = random_number(228);
+				contnum = random_number(230);
 
 				printf("# random type %d\n", contnum);
 
@@ -7431,6 +7431,93 @@ void printRandoms(int lower, int upper, int count)
 						}
 
 						if (random_number(25) == 1) {
+							randomdungeondamage();
+						}
+						break;
+					case 229:
+						printf("# based on DarkGod Temple\n", contnum);
+						printf("L:183:85:210:10:217:5\n");
+						printf("A:50:90:87:10:56:0:113:113\n");
+						printf("O:30:10:25:15\n");
+						printf("F:ADJUST_LEVEL_2 | CAVE | CAVERN | NO_DESTROY | \n");
+						printf("F:NO_SHAFT | NO_GENO | MAGMA_VEIN | \n");
+						printf("R:95:3\n");
+						printf("M:UNIQUE | SMART | WEIRD_MIND | DEATH_ORB | ELDRITCH_HORROR | \n");
+						printf("M:RES_TELE | NAZGUL | \n");
+						printf("S:MULTIPLY | ROCKET | HAND_DOOM | TELE_LEVEL | S_UNIQUE | \n");
+						printf("S:S_RANDOM | \n");
+						printf("R:5:0\n");
+						break;
+					case 230:
+						printf("# randomized dark temple\n", contnum);
+						printf("L:183:85:210:10:217:5\n");
+						printf("A:50:90:87:10:56:0:113:113\n");
+						printf("O:30:10:25:15\n");
+						randomfillmethod();
+
+						if (random_number(20) == 1) printf("F:FLAT\n");
+						if (random_number(40) == 1) printf("F:LAVA_RIVER\n");
+						if (random_number(70) == 1) printf("F:LAVA_RIVERS\n");
+						if (random_number(8) == 1) printf("F:CAVERN\n");
+						if (random_number(12) == 1) printf("F:CAVE\n");
+						if (random_number(40) == 1) printf("F:FORGET\n");
+						if (random_number(2) == 1) printf("F:RANDOM_TOWNS\n");
+						if (random_number(15) == 1) printf("F:CIRCULAR_ROOMS\n");
+						if (random_number(60) == 1) printf("F:DOUBLE\n");
+						if (random_number(20) == 1) printf("F:WATER_RIVER\n");
+						if (random_number(24) == 1) printf("F:WATER_RIVERS\n");
+						if (random_number(30) == 1) printf("F:SAND_VEIN\n");
+						if (random_number(20) == 1) printf("F:QUARTZ_VEIN\n");
+						if (random_number(6) == 1) printf("F:MAGMA_VEIN\n");
+						if (random_number(10) == 1) printf("F:NO_DOORS\n");
+						if (random_number(3) == 1) printf("F:NO_DESTROY\n");
+						if (random_number(10) == 1) printf("F:EMPTY\n");
+						if (random_number(40) == 1) printf("F:NO_STREAMERS\n");
+						if (random_number(3) == 1) printf("F:NO_SHAFT\n");
+
+						if (random_number(5) == 1) {
+							switch (random_number(5)) {
+								case 1:
+								case 2:
+								default:
+									printf("F:ADJUST_LEVEL_1_2\n");
+									break;
+								case 3:
+								case 4:
+									printf("F:ADJUST_LEVEL_1\n");
+									break;
+								case 5:
+									printf("F:ADJUST_LEVEL_2\n");
+									break;
+							}
+						}
+
+						if (random_number(12) == 1) {
+							switch (random_number(3)) {
+								case 1:
+								default:
+									printf("F:SMALLEST\n");
+									break;
+								case 2:
+									printf("F:SMALL\n");
+									break;
+								case 3:
+									printf("F:BIG\n");
+									break;
+							}
+						}
+						if (random_number(80) == 1) {
+							if (random_number(5) == 1) printf("F:NO_BREATH\n");
+							else printf("F:WATER_BREATH\n");
+						}
+
+						if (random_number(3) == 1) {
+							printf("R:100:0\n");
+						} else {
+							randommonstermix();
+						}
+
+						if (random_number(35) == 1) {
 							randomdungeondamage();
 						}
 						break;

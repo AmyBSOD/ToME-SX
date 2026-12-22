@@ -1,0 +1,63 @@
+|||||oy
+~~~~~01|DarkGod
+~~~~~02|Gods|DarkGod
+#####R === DarkGod ===
+
+DarkGod is the creator of ToME and god of cheating.
+
+#####GThe benefits of Worshipping DarkGod
+ 1. DarkGod likes it if you kill unique monsters.
+
+#####GThe disadvantages of Worshipping DarkGod
+1. Your piety decreases slowly over time.
+3. He will completely abandon you if you wear The One Ring.
+~~~~~03|DarkGod|Prayers
+#####GDarkGod's Magic
+Worshipping DarkGod gives the adventurer access to a set of special
+cheat codes that come directly from the hands of DarkGod. These codes are
+activated by using your piety to cast rather than your spellpoints, and
+the level of codes that DarkGod will permit you to use is determined by
+your Prayer skill - how skillful you are in asking for his help without
+offending him!
+
+There is a special book called the "Tome of Darkness" which 
+contains instructions for the procedure for each of the cheats DarkGod will
+grant. There are six cheat codes all told, which are:
+1. [[[[[BCheat Sheet] (Level 1)
+   Grants temporary super precognition.
+#####v   Your Prayer and Divination skills must have reached a combined 
+#####v   average level of 1 in order to cast this spell.
+2. [[[[[BCode Editing] (Level 10)
+   Temporarily boosts your to-hit, to-damage, maximum HP and AC.
+#####v   Your Prayer and Meta skills must have reached a combined 
+#####v   average level of 1 in order to cast this spell.
+3. [[[[[BIronman] (Level 30)
+   Turns ironman mode on or off.
+#####v   Your Prayer and Earth skills must have reached a combined 
+#####v   average level of 1 in order to cast this spell.
+4. [[[[[BIdentify Trap] (Level 40)
+   Identifies an adjacent trap on the ground.
+#####v   Your Prayer and Mind skills must have reached a combined 
+#####v   average level of 1 in order to cast this spell.
+5. [[[[[BSwitcheroo] (Level 50)
+   Cures all nasty trap effects whose level isn't higher than the 
+   current dungeon level.
+#####v   Your Prayer and Temporal skills must have reached a combined 
+#####v   average level of 1 in order to cast this spell.
+6. [[[[[BGOI] (Level 66)
+   Makes you invulnerable for a few turns.
+   Performing a combat action will cancel the effect.
+#####v   Your Prayer and Mana skills must have reached a combined 
+#####v   average level of 1 in order to cast this spell.
+   
+Each of these cheats can be increased in level both by improving your Prayer
+skill, and by improving your Spell-power skill.
+
+In addition to his specific magic, DarkGod will also assist with your ability to
+use a standard skill in relation to how skilled you  are at Prayer. This
+skill is as follows:
+    *****c_sorcer.txt*0[Sorcery] at 1/2 the Prayer skill level.
+
+This skill allows you to cast all regular book spell schools, but the power to
+use so much magic is your hit points, which will be reduced proportionally to
+how much Sorcery skill you have been granted.

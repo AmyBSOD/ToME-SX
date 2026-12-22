@@ -19,6 +19,7 @@ files =
 	"g_lorien.txt",
 	"g_ingebo.txt",
 	"g_nienna.txt",
+	"g_darkgo.txt",
 	"g_vana.txt",
 	"g_vaire.txt",
 	"g_este.txt",

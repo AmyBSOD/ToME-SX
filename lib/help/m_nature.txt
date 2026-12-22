@@ -14,7 +14,7 @@ from the nature school at a level of 1/2 of your prayer level. E.g. if the skill
 spells.
 
 #####GNature Spells
-There are six spells available for the nature school. These spells are:
+There are various spells available for the nature school. These spells are:
 1. [[[[[GGrow Trees] (dual school level 6)
    Makes trees grow extremely quickly around you.
 #####v   Your Nature and Temporal skills must have reached a combined average level 

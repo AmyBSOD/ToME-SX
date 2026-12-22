@@ -9,7 +9,7 @@ blasts at the enemy. There are rumors of a "Tome of Elemental Magic"
 which contains all the elemental school spells within its bindings.
 
 #####sElemental Spells
-There are five spells available for the elemental school. These spells are:
+There are various spells available for the elemental school. These spells are:
 1. [[[[[sFire Lightning] (school level 1)
    Shoots a bolt that hits a single target.
    It randomly deals either fire or lightning damage.

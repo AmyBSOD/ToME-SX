@@ -6220,6 +6220,7 @@ void do_cmd_read_scroll(void)
 				abandon_god(GOD_VAIRE);
 				abandon_god(GOD_NESSA);
 				abandon_god(GOD_LORIEN);
+				abandon_god(GOD_DARKGOD);
 
 				ident = TRUE;
 

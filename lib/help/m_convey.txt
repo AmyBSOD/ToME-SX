@@ -14,7 +14,7 @@ skill "Spirituality: Prayer" is at level 10, you can cast up to level 5
 conveyance school spells.
 
 #####sConveyance Spells
-There are five spells available for the conveyance school. These Spells are:
+There are various spells available for the conveyance school. These Spells are:
 1. [[[[[sPhase Door] (school level 1)
    Teleports you on a small scale range.
    At spell level 30 it creates void jumpgates.

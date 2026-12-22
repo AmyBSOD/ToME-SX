@@ -920,7 +920,7 @@
 #define FEAT_SWITCHER           0xF4 /* 244 */
 
 #define FEAT_ALTAR2_HEAD         0xF5 /* 245 */
-#define FEAT_ALTAR2_TAIL         0xFC /* 252 */
+#define FEAT_ALTAR2_TAIL         0xFD /* 253 */
 
 /* Features 0xCF - 0xFF -- unused */
 
@@ -4583,8 +4583,8 @@
 #define DF1_LAVA_RIVER          0x00000080L	/* Allow a single lava streamer on a level */
 #define DF1_WATER_RIVERS        0x00000100L	/* Allow multiple water streamers on a level */
 #define DF1_LAVA_RIVERS         0x00000200L	/* Allow multiple lava streamers on a level */
-#define DF1_CAVE                0x00000400L	/* Allow rooms */
-#define DF1_CAVERN              0x00000800L	/* Allow cavern rooms */
+#define DF1_CAVE                0x00000400L	/* Allow rooms (i.e. fractal caves instead of regular rooms) */
+#define DF1_CAVERN              0x00000800L	/* Allow cavern rooms (i.e. craters) */
 #define DF1_NO_UP               0x00001000L	/* Disallow up stairs */
 #define DF1_HOT                 0x00002000L	/* Corpses on ground and in pack decay quicker through heat */
 #define DF1_COLD                0x00004000L	/* Corpses on ground and in pack decay quicker through cold */
@@ -4593,7 +4593,7 @@
 #define DF1_NO_DESTROY          0x00020000L	/* No destroyed levels in dungeon */
 #define DF1_SAND_VEIN           0x00040000L	/* Like in the sandworm lair */
 #define DF1_CIRCULAR_ROOMS      0x00080000L	/* Allow circular rooms */
-#define DF1_EMPTY               0x00100000L	/* Allow arena levels */
+#define DF1_EMPTY               0x00100000L	/* Always generate empty arena levels */
 #define DF1_DAMAGE_FEAT         0x00200000L     /* background damage effects affect the terrain */
 #define DF1_FLAT                0x00400000L	/* Creates paths to next areas at edge of level, like Barrowdowns */
 #define DF1_TOWER               0x00800000L	/* You start at bottom and go up rather than the reverse */
@@ -6437,7 +6437,8 @@ extern int PlayerUID;
 #define GOD_VAIRE               16
 #define GOD_NESSA               17
 #define GOD_LORIEN              18
-#define MAX_GODS_INIT           19
+#define GOD_DARKGOD             19
+#define MAX_GODS_INIT           20
 
 #define GOD(g)                  if (p_ptr->pgod == (g))
 #define PRAY_GOD(g)             if ((p_ptr->pgod == (g)) && (p_ptr->praying))

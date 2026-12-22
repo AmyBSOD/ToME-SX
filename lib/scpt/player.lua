@@ -65,6 +65,13 @@ function __birth_hook_objects()
 		inven_carry(obj, FALSE)
 		end_object(obj)
 	end
+	if get_class_name() == "Cheat Priest" then
+		local obj = create_object(TV_BOOK, 255);
+		obj.pval = find_spell("Cheat Sheet")
+		obj.ident = bor(obj.ident, IDENT_MENTAL, IDENT_KNOWN)
+		inven_carry(obj, FALSE)
+		end_object(obj)
+	end
 	if get_class_name() == "Paladin" then
 		local obj = create_object(TV_BOOK, 255);
 		obj.pval = find_spell("Divine Aim")

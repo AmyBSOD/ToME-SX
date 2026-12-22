@@ -2378,6 +2378,7 @@ C:a:g:Este
 C:a:g:Vana
 C:a:g:Vaire
 C:a:g:Nessa
+C:a:g:DarkGod
 C:a:g:Lorien
 C:a:k:+0:+200:Clear-mind
 C:a:k:+0:+200:Cleaning
@@ -2642,6 +2643,19 @@ C:a:k:+1000:+0:Fire
 C:a:k:+1000:+0:Air
 C:a:k:+1000:+0:Earth
 C:a:k:+1000:+0:Water
+
+C:a:N:Cheat Priest
+C:a:D:A priest that serves DarkGod to bring down
+C:a:D:the empire of fear and shadows of Morgoth.
+C:a:O:21:5:1d1
+C:a:g:DarkGod
+C:a:k:+0:+800:Prayer
+C:a:k:+1000:+500:Barehand-combat
+C:a:k:+0:+250:Dodging
+C:a:k:+0:+200:Sneakiness
+C:a:k:+0:+200:Hidden-Sight
+C:a:k:+0:+100:Combat
+C:a:k:+0:+150:Spirituality
 
 C:a:N:Death Priest
 C:a:D:A priest that serves Mandos to bring down

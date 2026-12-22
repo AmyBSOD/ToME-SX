@@ -3562,7 +3562,7 @@ static void a_m_aux_2(object_type *o_ptr, int level, int power)
 			rating += 30;
 
 			/* Mention the item */
-			if ((cheat_peek) || (p_ptr->precognition)) object_mention(o_ptr);
+			if ((cheat_peek) || (p_ptr->tim_cheatsheet) || (p_ptr->precognition)) object_mention(o_ptr);
 
 			break;
 		}
@@ -3606,7 +3606,7 @@ static void a_m_aux_2(object_type *o_ptr, int level, int power)
 				rating += 5;
 
 				/* Mention the item */
-				if ((cheat_peek) || (p_ptr->precognition)) object_mention(o_ptr);
+				if ((cheat_peek) || (p_ptr->tim_cheatsheet) || (p_ptr->precognition)) object_mention(o_ptr);
 				dragon_resist(o_ptr);
 			}
 			break;
@@ -3619,7 +3619,7 @@ static void a_m_aux_2(object_type *o_ptr, int level, int power)
 				rating += 5;
 
 				/* Mention the item */
-				if ((cheat_peek) || (p_ptr->precognition)) object_mention(o_ptr);
+				if ((cheat_peek) || (p_ptr->tim_cheatsheet) || (p_ptr->precognition)) object_mention(o_ptr);
 				dragon_resist(o_ptr);
 			}
 			break;
@@ -3755,7 +3755,7 @@ static void a_m_aux_3(object_type *o_ptr, int level, int power)
 					rating += 25;
 
 					/* Mention the item */
-					if ((cheat_peek) || (p_ptr->precognition)) object_mention(o_ptr);
+					if ((cheat_peek) || (p_ptr->tim_cheatsheet) || (p_ptr->precognition)) object_mention(o_ptr);
 
 					break;
 				}
@@ -3781,7 +3781,7 @@ static void a_m_aux_3(object_type *o_ptr, int level, int power)
 					rating += 5;
 
 					/* Mention the item */
-					if ((cheat_peek) || (p_ptr->precognition)) object_mention(o_ptr);
+					if ((cheat_peek) || (p_ptr->tim_cheatsheet) || (p_ptr->precognition)) object_mention(o_ptr);
 
 					break;
 				}
@@ -3807,7 +3807,7 @@ static void a_m_aux_3(object_type *o_ptr, int level, int power)
 					rating += 10;
 
 					/* Mention the item */
-					if ((cheat_peek) || (p_ptr->precognition)) object_mention(o_ptr);
+					if ((cheat_peek) || (p_ptr->tim_cheatsheet) || (p_ptr->precognition)) object_mention(o_ptr);
 
 					break;
 				}
@@ -3833,7 +3833,7 @@ static void a_m_aux_3(object_type *o_ptr, int level, int power)
 					rating += 15;
 
 					/* Mention the item */
-					if ((cheat_peek) || (p_ptr->precognition)) object_mention(o_ptr);
+					if ((cheat_peek) || (p_ptr->tim_cheatsheet) || (p_ptr->precognition)) object_mention(o_ptr);
 
 					break;
 				}
@@ -4029,7 +4029,7 @@ static void a_m_aux_3(object_type *o_ptr, int level, int power)
 					o_ptr->pval = 1 + m_bonus(3, level);
 
 					/* Mention the item */
-					if ((cheat_peek) || (p_ptr->precognition)) object_mention(o_ptr);
+					if ((cheat_peek) || (p_ptr->tim_cheatsheet) || (p_ptr->precognition)) object_mention(o_ptr);
 					break;
 				}
 
@@ -4057,7 +4057,7 @@ static void a_m_aux_3(object_type *o_ptr, int level, int power)
 					rating += 25;
 
 					/* Mention the item */
-					if ((cheat_peek) || (p_ptr->precognition)) object_mention(o_ptr);
+					if ((cheat_peek) || (p_ptr->tim_cheatsheet) || (p_ptr->precognition)) object_mention(o_ptr);
 
 					break;
 				}
@@ -4082,7 +4082,7 @@ static void a_m_aux_3(object_type *o_ptr, int level, int power)
 					rating += 5;
 
 					/* Mention the item */
-					if ((cheat_peek) || (p_ptr->precognition)) object_mention(o_ptr);
+					if ((cheat_peek) || (p_ptr->tim_cheatsheet) || (p_ptr->precognition)) object_mention(o_ptr);
 
 					break;
 				}
@@ -4108,7 +4108,7 @@ static void a_m_aux_3(object_type *o_ptr, int level, int power)
 					rating += 10;
 
 					/* Mention the item */
-					if ((cheat_peek) || (p_ptr->precognition)) object_mention(o_ptr);
+					if ((cheat_peek) || (p_ptr->tim_cheatsheet) || (p_ptr->precognition)) object_mention(o_ptr);
 
 					break;
 				}
@@ -4134,7 +4134,7 @@ static void a_m_aux_3(object_type *o_ptr, int level, int power)
 					rating += 15;
 
 					/* Mention the item */
-					if ((cheat_peek) || (p_ptr->precognition)) object_mention(o_ptr);
+					if ((cheat_peek) || (p_ptr->tim_cheatsheet) || (p_ptr->precognition)) object_mention(o_ptr);
 
 					break;
 				}
@@ -4154,7 +4154,7 @@ static void a_m_aux_3(object_type *o_ptr, int level, int power)
 					o_ptr->to_d = 1 + m_bonus(5, level);
 
 					/* Mention the item */
-					if ((cheat_peek) || (p_ptr->precognition)) object_mention(o_ptr);
+					if ((cheat_peek) || (p_ptr->tim_cheatsheet) || (p_ptr->precognition)) object_mention(o_ptr);
 					break;
 				}
 
@@ -4286,7 +4286,7 @@ static void a_m_aux_3(object_type *o_ptr, int level, int power)
 					rating += 25;
 
 					/* Mention the item */
-					if ((cheat_peek) || (p_ptr->precognition)) object_mention(o_ptr);
+					if ((cheat_peek) || (p_ptr->tim_cheatsheet) || (p_ptr->precognition)) object_mention(o_ptr);
 
 					break;
 				}
@@ -4579,7 +4579,7 @@ static void a_m_aux_4(object_type *o_ptr, int level, int power)
 			/* Rating boost */
 			rating += 25;
 			/*  Mention the item */
-			if ((cheat_peek) || (p_ptr->precognition)) object_mention(o_ptr);
+			if ((cheat_peek) || (p_ptr->tim_cheatsheet) || (p_ptr->precognition)) object_mention(o_ptr);
 		}
 		break;
 	case TV_POTION2:
@@ -5203,7 +5203,7 @@ void apply_magic(object_type *o_ptr, int lev, bool okay, bool good, bool great)
 
 			k_ptr->artifact = TRUE;
 
-			if (cheat_peek || p_ptr->precognition) object_mention(o_ptr);
+			if (cheat_peek || p_ptr->tim_cheatsheet || p_ptr->precognition) object_mention(o_ptr);
 		}
 
 		return;
@@ -5328,7 +5328,7 @@ void apply_magic(object_type *o_ptr, int lev, bool okay, bool good, bool great)
 		good_item_flag = TRUE;
 
 		/* Cheat -- peek at the item */
-		if ((cheat_peek) || (p_ptr->precognition)) object_mention(o_ptr);
+		if ((cheat_peek) || (p_ptr->tim_cheatsheet) || (p_ptr->precognition)) object_mention(o_ptr);
 
 		/* Spell in it ? no ! */
 		if (a_ptr->flags5 & TR5_SPELL_CONTAIN)
@@ -5525,7 +5525,7 @@ try_an_other_ego:
 		}
 
 		/* Cheat -- describe the item */
-		if ((cheat_peek) || (p_ptr->precognition)) object_mention(o_ptr);
+		if ((cheat_peek) || (p_ptr->tim_cheatsheet) || (p_ptr->precognition)) object_mention(o_ptr);
 	}
 
 
@@ -6180,7 +6180,7 @@ bool make_object(object_type *j_ptr, bool good, bool great, obj_theme theme)
 		rating += (k_info[j_ptr->k_idx].level - dun_level);
 
 		/* Cheat -- peek at items */
-		if ((cheat_peek) || (p_ptr->precognition)) object_mention(j_ptr);
+		if ((cheat_peek) || (p_ptr->tim_cheatsheet) || (p_ptr->precognition)) object_mention(j_ptr);
 	}
 
 	/* Success */

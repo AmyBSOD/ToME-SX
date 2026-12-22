@@ -641,6 +641,13 @@ SCHOOL_LORIEN = add_school
 	["spell_power"] = TRUE,
 	["god"] = GOD_LORIEN,
 }
+SCHOOL_DARKGOD = add_school
+{
+	["name"] = "DarkGod",
+	["skill"] = SKILL_PRAY,
+	["spell_power"] = TRUE,
+	["god"] = GOD_DARKGOD,
+}
 
 -- New schools
 SCHOOL_AULE = add_school
@@ -875,6 +882,7 @@ tome_dofile("s_vana.lua")
 tome_dofile("s_vaire.lua")
 tome_dofile("s_nessa.lua")
 tome_dofile("s_lorien.lua")
+tome_dofile("s_darkgo.lua")
 
 -- List of spellbooks
 
@@ -1021,6 +1029,11 @@ school_book[41] = {
 -- Create the book of lorien
 school_book[42] = {
 	LORIEN_SLEEP_POWDER, LORIEN_COLLUSION, LORIEN_TIME_OUT,
+}
+
+-- Create the book of darkgod
+school_book[43] = {
+	DARKGOD_CHEATSHEET, DARKGOD_CODEEDITING, DARKGOD_IRONMAN, DARKGOD_IDTRAP, DARKGOD_SWITCHEROO, DARKGOD_GOI,
 }
 
 -- Dual school books by Amy

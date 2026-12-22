@@ -227,6 +227,7 @@ ingame_help
 					["Vaire"] = { "g_vaire.txt", 0 },  
 					["Nessa"] = { "g_nessa.txt", 0 },  
 					["Lorien"] = { "g_lorien.txt", 0 },  
+					["DarkGod"] = { "g_darkgo.txt", 0 },  
 				},
 				["skill"] =
 				{

@@ -1559,7 +1559,7 @@ bool create_artifact(object_type *o_ptr, bool a_scroll, bool get_name)
 	o_ptr->art_flags6 |= ( TR6_IGNORE_POIS );
 
 	total_flags = flag_cost(o_ptr, o_ptr->pval, FALSE);
-	if (cheat_peek) msg_format("%ld", total_flags);
+	if (cheat_peek || p_ptr->tim_cheatsheet) msg_format("%ld", total_flags);
 
 	if (a_cursed) curse_artifact(o_ptr);
 

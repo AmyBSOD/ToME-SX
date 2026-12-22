@@ -3279,7 +3279,7 @@ bool make_attack_normal(int m_idx, byte divis)
 								if (o_idx)
 								{
 									object_type *j_ptr;
-									if (cheat_xtra || cheat_peek)
+									if (cheat_xtra || cheat_peek || p_ptr->tim_cheatsheet)
 										msg_print("Moving object to black market...");
 
 									/* Get new object */

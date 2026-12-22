@@ -80,6 +80,11 @@ bool quest_one_move_hook(char *fmt)
 			cmsg_print(TERM_YELLOW, "'Also, Lorien will abandon you if you wear it.'");
 		}
 
+		GOD(GOD_DARKGOD)
+		{
+			cmsg_print(TERM_YELLOW, "'Also, DarkGod will abandon you if you wear it.'");
+		}
+
 		GOD(GOD_ULMO)
 		{
 			cmsg_print(TERM_YELLOW, "'Also, Ulmo will abandon you if you wear it.'");
@@ -209,6 +214,7 @@ bool quest_one_wield_hook(char *fmt)
 	abandon_god(GOD_VAIRE);
 	abandon_god(GOD_NESSA);
 	abandon_god(GOD_LORIEN);
+	abandon_god(GOD_DARKGOD);
 
 	/*
 	 * Ok now we are evil, right ?

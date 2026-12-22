@@ -9,7 +9,7 @@ to create the final spell effect. There are rumors of a "Tome of the Eternal
 Flame" which contains all the fire school spells within its bindings.
 
 #####RFire Spells
-There are five spells available for the fire school. These spells are:
+There are various spells available for the fire school. These spells are:
 1. [[[[[RGlobe of Light] (school level 1)
    Creates a globe of pure light.
    At spell level 3 it starts damaging monsters.

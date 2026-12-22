@@ -503,6 +503,12 @@ s16b get_skill(int skill)
 
 	getskillvalue = (s_info[skill].value / SKILL_STEP);
 
+	GOD(GOD_DARKGOD) {
+		if ((skill == SKILL_SORCERY) && (get_skill(SKILL_PRAY) > (getskillvalue * 2)) ) {
+			getskillvalue = (get_skill(SKILL_PRAY) / 2);
+		}
+	}
+
 	if (p_ptr->nastytrap137 && (getskillvalue > 0)) {
 		getskillvalue -= 10;
 		if (getskillvalue < 0) getskillvalue = 0;
@@ -532,6 +538,12 @@ s16b get_skill_scale(int skill, u32b scale)
 	int getskillvalue;
 
 	getskillvalue = s_info[skill].value;
+
+	GOD(GOD_DARKGOD) {
+		if ((skill == SKILL_SORCERY) && (s_info[SKILL_PRAY].value > (getskillvalue * 2)) ) {
+			getskillvalue = (s_info[SKILL_PRAY].value / 2);
+		}
+	}
 
 	if (p_ptr->nastytrap137 && (getskillvalue > 0)) {
 		getskillvalue -= 10000;

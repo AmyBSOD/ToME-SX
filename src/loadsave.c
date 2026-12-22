@@ -687,7 +687,10 @@ static bool do_extra(int flag)
 	do_s16b(&p_ptr->tim_rapidfire, flag);
 	do_s16b(&p_ptr->tim_bombsquad, flag);
 	do_s16b(&p_ptr->tim_dancing, flag);
+	do_s16b(&p_ptr->tim_cheatsheet, flag);
 	do_s16b(&p_ptr->am_dancing, flag);
+	do_s16b(&p_ptr->tim_codeediting, flag);
+	do_s16b(&p_ptr->am_codeediting, flag);
 	do_s16b(&p_ptr->tim_manavoid, flag);
 	do_s16b(&p_ptr->tim_dragonblood_fire, flag);
 	do_s16b(&p_ptr->tim_dragonblood_cold, flag);

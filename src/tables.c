@@ -3079,6 +3079,21 @@ deity_type deity_info_init[MAX_GODS_INIT] =
 			"",
 		},
 	},
+	{
+		"DarkGod",
+		{
+			"The god of cheating.",
+			"He created ToME. Praise him, for without him you wouldn't be here.",
+			"",
+			"",
+			"",
+			"",
+			"",
+			"",
+			"",
+			"",
+		},
+	},
 
 };
 

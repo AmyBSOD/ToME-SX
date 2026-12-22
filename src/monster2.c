@@ -2767,7 +2767,7 @@ s16b place_monster_one(int y, int x, int r_idx, int ego, bool slp, int status, b
 		if (r_ptr->flags1 & (RF1_UNIQUE))
 		{
 			/* Message for cheaters */
-			if ((cheat_hear) || (p_ptr->precognition)) msg_format("Deep Unique (%s).", name);
+			if ((cheat_hear) || (p_ptr->tim_cheatsheet) || (p_ptr->precognition)) msg_format("Deep Unique (%s).", name);
 
 			/* Boost rating by twice delta-depth */
 			rating += (r_ptr->level - dun_level) * 2;
@@ -2777,7 +2777,7 @@ s16b place_monster_one(int y, int x, int r_idx, int ego, bool slp, int status, b
 		else
 		{
 			/* Message for cheaters */
-			if ((cheat_hear) || (p_ptr->precognition)) msg_format("Deep Monster (%s).", name);
+			if ((cheat_hear) || (p_ptr->tim_cheatsheet) || (p_ptr->precognition)) msg_format("Deep Monster (%s).", name);
 
 			/* Boost rating by delta-depth */
 			rating += (r_ptr->level - dun_level);
@@ -2788,7 +2788,7 @@ s16b place_monster_one(int y, int x, int r_idx, int ego, bool slp, int status, b
 	else if (r_ptr->flags1 & (RF1_UNIQUE))
 	{
 		/* Unique monsters induce message */
-		if ((cheat_hear) || (p_ptr->precognition)) msg_format("Unique (%s).", name);
+		if ((cheat_hear) || (p_ptr->tim_cheatsheet) || (p_ptr->precognition)) msg_format("Unique (%s).", name);
 	}
 
 
@@ -3602,7 +3602,7 @@ bool alloc_monster(int dis, bool slp)
 	{
 		if (alloc_horde(y, x))
 		{
-			if ((cheat_hear) || (p_ptr->precognition)) msg_print("Monster horde.");
+			if ((cheat_hear) || (p_ptr->tim_cheatsheet) || (p_ptr->precognition)) msg_print("Monster horde.");
 			return (TRUE);
 		}
 	}

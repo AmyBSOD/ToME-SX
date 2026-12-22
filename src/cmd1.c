@@ -3279,7 +3279,7 @@ void py_attack(int y, int x, int max_blow)
 							{
 								drain_heal = damroll(4, (drain_result / 6));
 
-								if (cheat_xtra)
+								if (cheat_xtra || p_ptr->tim_cheatsheet)
 								{
 									msg_format("Draining left: %d", drain_left);
 								}

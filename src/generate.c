@@ -1684,7 +1684,7 @@ static void destroy_level(void)
 	cave_type *c_ptr;
 
 	/* Note destroyed levels */
-	if ((cheat_room) || (p_ptr->precognition)) msg_print("Destroyed Level");
+	if ((cheat_room) || (p_ptr->tim_cheatsheet) || (p_ptr->precognition)) msg_print("Destroyed Level");
 
 	/* Drop a few epi-centers (usually about two) */
 	for (n = 0; n < randint(5); n++)
@@ -3550,7 +3550,7 @@ static void build_type5(int by0, int bx0)
 	if (empty) return;
 
 	/* Describe */
-	if (cheat_room || p_ptr->precognition)
+	if (cheat_room || p_ptr->tim_cheatsheet || p_ptr->precognition)
 	{
 		/* Room type */
 		msg_format("Monster nest (%s)", name);
@@ -3805,7 +3805,7 @@ static void build_type5x(int by0, int bx0)
 	if (empty) return;
 
 	/* Describe */
-	if (cheat_room || p_ptr->precognition)
+	if (cheat_room || p_ptr->tim_cheatsheet || p_ptr->precognition)
 	{
 		/* Room type */
 		msg_format("Monster nest (%s)", name);
@@ -4249,12 +4249,12 @@ static void build_type6(int by0, int bx0)
 	}
 
 	/* Message */
-	if (cheat_room || p_ptr->precognition)
+	if (cheat_room || p_ptr->tim_cheatsheet || p_ptr->precognition)
 	{
 		/* Room type */
 		msg_format("Monster pit (%s)", name);
 
-		if (cheat_hear || p_ptr->precognition)
+		if (cheat_hear || p_ptr->tim_cheatsheet || p_ptr->precognition)
 		{
 			/* Contents */
 			for (i = 0; i < 8; i++)
@@ -4931,12 +4931,12 @@ static void build_type6x(int by0, int bx0)
 	}
 
 	/* Message */
-	if (cheat_room || p_ptr->precognition)
+	if (cheat_room || p_ptr->tim_cheatsheet || p_ptr->precognition)
 	{
 		/* Room type */
 		msg_format("Monster pit (%s)", name);
 
-		if (cheat_hear || p_ptr->precognition)
+		if (cheat_hear || p_ptr->tim_cheatsheet || p_ptr->precognition)
 		{
 			/* Contents */
 			for (i = 0; i < 8; i++)
@@ -5527,7 +5527,7 @@ static void build_type7(int by0, int bx0)
 #endif
 
 	/* Message */
-	if (cheat_room || p_ptr->precognition) msg_format("Lesser Vault '%s'", vaultname);
+	if (cheat_room || p_ptr->tim_cheatsheet || p_ptr->precognition) msg_format("Lesser Vault '%s'", vaultname);
 
 	/* Boost the rating */
 	rating += v_ptr->rat;
@@ -5592,7 +5592,7 @@ static void build_type8(int by0, int bx0)
 #endif
 
 	/* Message */
-	if (cheat_room || p_ptr->precognition) msg_format("Greater Vault '%s'", vaultname);
+	if (cheat_room || p_ptr->tim_cheatsheet || p_ptr->precognition) msg_format("Greater Vault '%s'", vaultname);
 
 	/* Boost the rating */
 	rating += v_ptr->rat;
@@ -5655,7 +5655,7 @@ static void build_type13(int by0, int bx0)
 #endif
 
 	/* Message */
-	if (cheat_room || p_ptr->precognition) msg_format("Interesting Room '%s'", vaultname);
+	if (cheat_room || p_ptr->tim_cheatsheet || p_ptr->precognition) msg_format("Interesting Room '%s'", vaultname);
 
 	/* Boost the rating */
 	rating += v_ptr->rat;
@@ -6647,7 +6647,7 @@ static void build_bubble_vault(int x0, int y0, int xsize, int ysize)
 	int xhsize = xsize / 2;
 	int yhsize = ysize / 2;
 
-	if (cheat_room) msg_print("Bubble Vault");
+	if (cheat_room || p_ptr->tim_cheatsheet) msg_print("Bubble Vault");
 
 	/* Allocate center of bubbles */
 	center[0].x = randint(xsize - 3) + 1;
@@ -6849,7 +6849,7 @@ static void build_room_vault(int x0, int y0, int xsize, int ysize)
 	xhsize = xsize / 2;
 	yhsize = ysize / 2;
 
-	if (cheat_room) msg_print("Room Vault");
+	if (cheat_room || p_ptr->tim_cheatsheet) msg_print("Room Vault");
 
 	/* Fill area so don't get problems with arena levels */
 	for (x1 = 0; x1 <= xsize; x1++)
@@ -6907,7 +6907,7 @@ static void build_cave_vault(int x0, int y0, int xsiz, int ysiz)
 	xsize = xhsize * 2;
 	ysize = yhsize * 2;
 
-	if (cheat_room) msg_print("Cave Vault");
+	if (cheat_room || p_ptr->tim_cheatsheet) msg_print("Cave Vault");
 
 	light = done = FALSE;
 	room = TRUE;
@@ -7074,7 +7074,7 @@ static void build_maze_vault(int x0, int y0, int xsize, int ysize)
 	cave_type *c_ptr;
 
 
-	if (cheat_room) msg_print("Maze Vault");
+	if (cheat_room || p_ptr->tim_cheatsheet) msg_print("Maze Vault");
 
 	/* Choose lite or dark */
 	light = (dun_level <= randint(25));
@@ -7150,7 +7150,7 @@ static void build_mini_c_vault(int x0, int y0, int xsize, int ysize)
 	int i, m, n, num_vertices;
 	int *visited;
 
-	if (cheat_room) msg_print("Mini Checker Board Vault");
+	if (cheat_room || p_ptr->tim_cheatsheet) msg_print("Mini Checker Board Vault");
 
 	/* Pick a random room size */
 	dy = ysize / 2 - 1;
@@ -7465,7 +7465,7 @@ static void build_castle_vault(int x0, int y0, int xsize, int ysize)
 	y2 = y0 + dy;
 	x2 = x0 + dx;
 
-	if (cheat_room) msg_print("Castle Vault");
+	if (cheat_room || p_ptr->tim_cheatsheet) msg_print("Castle Vault");
 
 	/* Generate the room */
 	for (y = y1 - 1; y <= y2 + 1; y++)
@@ -7589,7 +7589,7 @@ static void build_target_vault(int x0, int y0, int xsize, int ysize)
 	h3 = randint(32);
 	h4 = randint(32) - 16;
 
-	if (cheat_room) msg_print("Target Vault");
+	if (cheat_room || p_ptr->tim_cheatsheet) msg_print("Target Vault");
 
 	/* Work out outer radius */
 	if (xsize > ysize)
@@ -8574,7 +8574,7 @@ bool level_generate_dungeon(cptr name)
 	{
 		empty_level = TRUE;
 
-		if (cheat_room || p_ptr->precognition)
+		if (cheat_room || p_ptr->tim_cheatsheet || p_ptr->precognition)
 		{
 			msg_print("Arena level.");
 		}
@@ -8594,7 +8594,7 @@ bool level_generate_dungeon(cptr name)
 		cavern = TRUE;
 
 		/* Make a large fractal cave in the middle of the dungeon */
-		if (cheat_room)
+		if (cheat_room || p_ptr->tim_cheatsheet)
 		{
 			msg_print("Cavern on level.");
 		}
@@ -8925,7 +8925,7 @@ bool level_generate_dungeon(cptr name)
 	/* Add some sand streamers */
 	if ((dungeon_flags1 & DF1_SAND_VEIN) && !rand_int(4))
 	{
-		if ((cheat_room) || (p_ptr->precognition)) msg_print("Sand vein.");
+		if ((cheat_room || p_ptr->tim_cheatsheet) || (p_ptr->precognition)) msg_print("Sand vein.");
 		build_streamer(FEAT_SANDWALL, DUN_STR_SC);
 	}
 
@@ -8948,12 +8948,12 @@ bool level_generate_dungeon(cptr name)
 	/* Hack -- Add some rivers if requested */
 	if ((dungeon_flags1 & DF1_WATER_RIVER) && !rand_int(4))
 	{
-		if (cheat_room || p_ptr->precognition) msg_print("River of water.");
+		if (cheat_room || p_ptr->tim_cheatsheet || p_ptr->precognition) msg_print("River of water.");
 		add_river(FEAT_DEEP_WATER, FEAT_SHAL_WATER);
 	}
 	if ((dungeon_flags1 & DF1_LAVA_RIVER) && !rand_int(4))
 	{
-		if ((cheat_room) || (p_ptr->precognition)) msg_print("River of lava.");
+		if ((cheat_room) || (p_ptr->tim_cheatsheet) || (p_ptr->precognition)) msg_print("River of lava.");
 		add_river(FEAT_DEEP_LAVA, FEAT_SHAL_LAVA);
 	}
 
@@ -8967,7 +8967,7 @@ bool level_generate_dungeon(cptr name)
 			if (rand_int(3) == 0)
 			{
 				add_river(FEAT_DEEP_WATER, FEAT_SHAL_WATER);
-				if (!said && ((cheat_room) || (p_ptr->precognition))) msg_print("Rivers of water.");
+				if (!said && ((cheat_room) || (p_ptr->tim_cheatsheet) || (p_ptr->precognition))) msg_print("Rivers of water.");
 				said = TRUE;
 			}
 		}
@@ -8983,7 +8983,7 @@ bool level_generate_dungeon(cptr name)
 			if (rand_int(3) == 0)
 			{
 				add_river(FEAT_DEEP_LAVA, FEAT_SHAL_LAVA);
-				if (!said && ((cheat_room) || (p_ptr->precognition))) msg_print("Rivers of lava.");
+				if (!said && ((cheat_room) || (p_ptr->tim_cheatsheet) || (p_ptr->precognition))) msg_print("Rivers of lava.");
 				said = TRUE;
 			}
 		}
@@ -9600,7 +9600,7 @@ static bool cave_gen(void)
 			i += 1;
 
 			if (i > small_tester) i = small_tester;
-			else if (cheat_hear)
+			else if (cheat_hear || p_ptr->tim_cheatsheet)
 			{
 				msg_format("Reduced monsters base from %d to %d", small_tester, i);
 			}
@@ -10030,7 +10030,7 @@ tryguardian:
 			good_item_flag = TRUE;
 
 			/* Make cheaters and precog aware of the ghost */
-			if (cheat_hear || p_ptr->precognition) msg_print("Player Ghost.");
+			if (cheat_hear || p_ptr->tim_cheatsheet || p_ptr->precognition) msg_print("Player Ghost.");
 
 			/* Stop trying to place the ghost */
 			break;
@@ -10379,7 +10379,7 @@ void generate_grid_mana()
 	{
 		xtra_magic = TRUE;
 
-		if (cheat_room || p_ptr->precognition)
+		if (cheat_room || p_ptr->tim_cheatsheet || p_ptr->precognition)
 		{
 			msg_print("Magical level");
 		}
@@ -10693,7 +10693,7 @@ void generate_cave(void)
 				/* Requested size level */
 				if (d_ptr->size_x != -1)
 				{
-					if (cheat_room || p_ptr->precognition)
+					if (cheat_room || p_ptr->tim_cheatsheet || p_ptr->precognition)
 					{
 						msg_print ("A 'size' dungeon level.");
 					}
@@ -10709,7 +10709,7 @@ void generate_cave(void)
 					panel_row_min = max_panel_rows * (SCREEN_HGT / 2);
 					panel_col_min = max_panel_cols * (SCREEN_WID / 2);
 
-					if (cheat_room)
+					if (cheat_room || p_ptr->tim_cheatsheet)
 					{
 						msg_format("X:%d, Y:%d.", max_panel_cols, max_panel_rows);
 					}
@@ -10718,7 +10718,7 @@ void generate_cave(void)
 				else if (!(dungeon_flags1 & DF1_BIG) &&
 				                (dungeon_flags1 & DF1_SMALLEST))
 				{
-					if (cheat_room || p_ptr->precognition)
+					if (cheat_room || p_ptr->tim_cheatsheet || p_ptr->precognition)
 					{
 						msg_print ("A 'small' dungeon level.");
 					}
@@ -10734,7 +10734,7 @@ void generate_cave(void)
 					panel_row_min = max_panel_rows * (SCREEN_HGT / 2);
 					panel_col_min = max_panel_cols * (SCREEN_WID / 2);
 
-					if (cheat_room)
+					if (cheat_room || p_ptr->tim_cheatsheet)
 					{
 						msg_format("X:1, Y:1.");
 					}
@@ -10746,7 +10746,7 @@ void generate_cave(void)
 				                 (dungeon_flags1 & DF1_SMALL) ||
 				                 (small_levels && rand_int(SMALL_LEVEL) == 0)))
 				{
-					if (cheat_room || p_ptr->precognition)
+					if (cheat_room || p_ptr->tim_cheatsheet || p_ptr->precognition)
 					{
 						msg_print ("A 'small' dungeon level.");
 					}
@@ -10765,7 +10765,7 @@ void generate_cave(void)
 					panel_row_min = max_panel_rows * (SCREEN_HGT / 2);
 					panel_col_min = max_panel_cols * (SCREEN_WID / 2);
 
-					if (cheat_room)
+					if (cheat_room || p_ptr->tim_cheatsheet)
 					{
 						msg_format("X:%d, Y:%d.", max_panel_cols, max_panel_rows);
 					}
@@ -10870,7 +10870,7 @@ void generate_cave(void)
 				{
 					/* Give message to cheaters */
 					if (cheat_room || cheat_hear ||
-					                cheat_peek || cheat_xtra || p_ptr->precognition)
+					                cheat_peek || p_ptr->tim_cheatsheet || cheat_xtra || p_ptr->precognition)
 					{
 						/* Message */
 						why = "boring level";
@@ -10960,4 +10960,16 @@ void generate_cave(void)
 
 	/* Player should get the first move upon entering the dungeon */
 	p_ptr->energy = 100;
+}
+
+void
+toggle_ironman_rooms()
+{
+	if (ironman_rooms) {
+		ironman_rooms = FALSE;
+		msg_print("Ironman mode has been turned off!");
+	} else {
+		ironman_rooms = TRUE;
+		msg_print("Ironman mode has been turned on!");
+	}
 }

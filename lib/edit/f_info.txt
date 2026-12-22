@@ -1337,3 +1337,8 @@ G:0:g
 F:FLOOR | REMEMBER | NOTICE | CAN_RUN
 D:0:You feel like laying down on a soft bed.
 
+N:253:Altar of Cheating
+G:0:D
+F:FLOOR | REMEMBER | NOTICE | CAN_RUN
+D:0:You don't feel like playing fair.
+

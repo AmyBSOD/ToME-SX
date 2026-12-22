@@ -767,7 +767,7 @@ static void mass_produce(object_type *o_ptr)
 
 	if (o_ptr->art_name)
 	{
-		if (cheat_peek && discount)
+		if ((cheat_peek || p_ptr->tim_cheatsheet) && discount)
 		{
 			msg_print("No discount on random artifacts.");
 		}

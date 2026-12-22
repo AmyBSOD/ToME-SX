@@ -973,7 +973,7 @@ extern void generate_grid_mana(void);
 extern byte calc_dungeon_type(void);
 extern void generate_cave(void);
 extern void build_rectangle(int y1, int x1, int y2, int x2, int feat, int info);
-
+extern void toggle_ironman_rooms(void);
 
 /* wild.c */
 extern int generate_area(int y, int x, bool border, bool corner, bool refresh);
@@ -1445,6 +1445,7 @@ extern bool glyph_creation(void);
 extern bool destroy_doors_touch(void);
 extern bool destroy_traps_touch(void);
 extern bool destroy_traps_touch_nasty(void);
+extern void id_trap_touch(void);
 extern bool sleep_monsters_touch(void);
 extern bool alchemy(void);
 extern void activate_ty_curse(void);
@@ -1751,6 +1752,8 @@ extern bool set_tim_sniper(int v);
 extern bool set_tim_rapidfire(int v);
 extern bool set_tim_bombsquad(int v);
 extern bool set_tim_dancing(int v, int dancebonus);
+extern bool set_tim_codeediting(int v, int codeeditbonus);
+extern bool set_tim_cheatsheet(int v);
 extern bool set_tim_manavoid(int v);
 extern bool set_tim_dragonblood_fire(int v);
 extern bool set_tim_dragonblood_cold(int v);
