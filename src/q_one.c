@@ -390,6 +390,10 @@ bool quest_one_death_hook(char *fmt)
 	{
 		ok = TRUE;
 	}
+	else if (magik(10) && (r_idx == test_monster_name("Underwater Sabrina")))
+	{
+		ok = TRUE;
+	}
 	else if (magik(10) && (r_idx == test_monster_name("Ariane")))
 	{
 		ok = TRUE;

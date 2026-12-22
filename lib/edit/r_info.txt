@@ -131976,7 +131976,7 @@ S:S_HI_UNDEAD | ANIM_DEAD
 D:This evil dude is flying around with his UFO, firing deadly homing rockets 
 D:at you. 
 
-N:7661:Sabrina
+N:7661:Underwater Sabrina
 G:$:r
 I:133:50d500:20:66:0
 W:80:5:400:12000
