@@ -81,7 +81,7 @@ I:10000:210:115:5:7
 C:120:100:80
 L:Orc | Troll | Half-Ogre | Beorning | Kobold | Gremlin | Ogre
 H:Gnome | Dwarf | Human | RohanKnight | Elf | Half-Elf | High-Elf | Wood-Elf
-H:Sea-Elf | Lizardman | Seelie-Fae | Ice-Dwarf | Daoine-Sidhe
+H:Sea-Elf | Lizardman | Seelie-Fae | Ice-Dwarf | Daoine-Sidhe | Atlantean
 
 N:9:Darg-Low the Grim(Human)
 I:20000:190:111:4:9
@@ -120,7 +120,7 @@ I:25000:190:115:5:7
 C:120:100:80
 L:Orc | Troll | Half-Ogre | Beorning | Kobold | Gremlin | Ogre
 H:Gnome | Dwarf | Human | RohanKnight | Elf | Half-Elf | High-Elf | Wood-Elf
-H:Sea-Elf | Lizardman | Ice-Dwarf | Seelie-Fae | Daoine-Sidhe
+H:Sea-Elf | Lizardman | Ice-Dwarf | Seelie-Fae | Daoine-Sidhe | Atlantean
 
 N:15:Oglign Dragon-Slayer(Dwarf)
 I:30000:195:112:4:8
@@ -190,7 +190,7 @@ H:Ogre |
 N:25:Palano(Thunderlord)
 I:0:210:115:6:6
 C:120:100:80
-L:Thunderlord | Steam-Mecha
+L:Thunderlord | Steam-Mecha | Atlantean
 H:Centaur
 
 N:26:Ludwig the Humble(Dwarf)
@@ -204,7 +204,7 @@ I:10000:185:110:5:23
 C:120:100:80
 L:Orc | Troll | Half-Ogre | Beorning | Kobold | Gremlin | Ogre
 H:Gnome | Dwarf | Human | RohanKnight | Elf | Half-Elf | High-Elf | Wood-Elf
-H:Sea-Elf | Lizardman | Ice-Dwarf | Seelie-Fae | Daoine-Sidhe
+H:Sea-Elf | Lizardman | Ice-Dwarf | Seelie-Fae | Daoine-Sidhe | Atlantean
 
 N:28:Torin the Chosen(High-Elf)
 I:25000:180:107:6:20
@@ -280,13 +280,13 @@ N:38:Gary Gygaz(Half-Troll)
 I:20000:250:150:10:5
 C:120:100:80
 H:Gnome | Dwarf | Human | RohanKnight | Elf | Half-Elf | High-Elf | Wood-Elf
-H:Sea-Elf | Lizardman | Ice-Dwarf | Seelie-Fae | Daoine-Sidhe
+H:Sea-Elf | Lizardman | Ice-Dwarf | Seelie-Fae | Daoine-Sidhe | Atlantean
 
 N:39:Histor the Goblin(Half-Orc)
 I:20000:250:150:10:5
 C:120:100:80
 H:Gnome | Dwarf | Human | RohanKnight | Elf | Half-Elf | High-Elf | Wood-Elf
-H:Sea-Elf | Lizardman | Ice-Dwarf | Seelie-Fae | Daoine-Sidhe
+H:Sea-Elf | Lizardman | Ice-Dwarf | Seelie-Fae | Daoine-Sidhe | Atlantean
 
 N:40:Zorak the Smart(Dwarf)
 I:30000:250:150:10:5
@@ -691,7 +691,7 @@ I:5000:210:115:6:6
 C:120:100:80
 L:Orc | Troll | Half-Ogre | Beorning | Kobold | Gremlin | Ogre
 H:Gnome | Dwarf | Human | RohanKnight | Elf | Half-Elf | High-Elf | Wood-Elf
-H:Sea-Elf | Lizardman | Ice-Dwarf | Seelie-Fae | Daoine-Sidhe
+H:Sea-Elf | Lizardman | Ice-Dwarf | Seelie-Fae | Daoine-Sidhe | Atlantean
 
 N:99:Martina(Human)
 I:5000:210:115:6:6
@@ -703,19 +703,19 @@ H:Ogre |
 N:100:Finor(Thunderlord)
 I:0:210:115:6:6
 C:120:100:80
-L:Thunderlord | Steam-Mecha
+L:Thunderlord | Steam-Mecha | Atlantean
 H:Centaur
 
 N:101:Fereless(Thunderlord)
 I:0:210:115:6:6
 C:120:100:80
-L:Thunderlord | Steam-Mecha
+L:Thunderlord | Steam-Mecha | Atlantean
 H:Centaur
 
 N:102:Tschaksom(Thunderlord)
 I:0:210:115:6:6
 C:120:100:80
-L:Thunderlord | Steam-Mecha
+L:Thunderlord | Steam-Mecha | Atlantean
 H:Centaur
 
 N:103:Ingwe(Elf)
@@ -1023,7 +1023,7 @@ I:3000:200:150:4:7
 C:180:150:110
 L:Orc
 H:Elf | Half-Elf | High-Elf | Dunadan | Hobbit | Dwarf | RohanKnight
-H:Wood-Elf | Sea-Elf | Lizardman | Ice-Dwarf | Seelie-Fae | Ogre
+H:Wood-Elf | Sea-Elf | Lizardman | Ice-Dwarf | Seelie-Fae | Ogre | Atlantean
 H:Troll | DeathMold | Half-Ogre | Beorning | Kobold | Gremlin | Daoine-Sidhe
 
 N:145:Feros Duul(Dark-Elf)
@@ -1040,7 +1040,7 @@ I:3000:130:110:4:10
 C:120:100:90
 L:Orc
 H:Elf | Half-Elf | High-Elf | Dunadan | Hobbit | Dwarf | RohanKnight
-H:Wood-Elf | Sea-Elf | Lizardman | Ice-Dwarf | Seelie-Fae | Ogre
+H:Wood-Elf | Sea-Elf | Lizardman | Ice-Dwarf | Seelie-Fae | Ogre | Atlantean
 H:Troll | DeathMold | Half-Ogre | Beorning | Kobold | Gremlin | Daoine-Sidhe
 
 N:147:Malah(Barbarian)

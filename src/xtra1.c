@@ -1757,8 +1757,6 @@ void calc_sanity(void)
 	/* Hack -- assume 5 sanity points per level. */
 	msane = 5 * (p_ptr->lev + 1) + (bonus * p_ptr->lev / 2);
 
-	if (msane < p_ptr->lev + 1) msane = p_ptr->lev + 1;
-
 	/* boost by Amy - otherwise, low-wisdom chars would have too little, and since brain smash "helpfully" deals
 	 * both sanity AND wisdom damage, that could otherwise instakill you...
 	 * clear mind skill gives significant boosts */
@@ -1772,6 +1770,8 @@ void calc_sanity(void)
 			msane += (p_ptr->grace / 1000);
 		}
 	}
+
+	if (msane < (p_ptr->lev + 1)) msane = p_ptr->lev + 1;
 
 	/* contamination reduces your max sanity */
 	if (p_ptr->contamination >= 10000) { /* 50% */
@@ -1797,6 +1797,9 @@ void calc_sanity(void)
 		msane *= 19;
 		msane /= 20;
 	}
+
+	/* we absolutely cannot allow the max to drop below 1 or there's a SIGFPE (Arithmetic exception) --Amy */
+	if (msane < 1) msane = 1;
 
 	if (p_ptr->msane != msane)
 	{
