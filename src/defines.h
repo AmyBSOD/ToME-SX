@@ -861,6 +861,7 @@
 #define FEAT_DMG_HOLYFIRE       0x7F
 #define FEAT_DMG_RADIOWAVE      0x80
 #define FEAT_DMG_AMOEBAE        0x81
+#define FEAT_DMG_FORCE          0x82
 
 #define FEAT_BETWEEN            0xA0 /* 160 */
 
@@ -3985,6 +3986,8 @@
 #define TRAP_OF_MIMICRY_I                 1071
 #define TRAP_OF_MIMICRY_II                1072
 #define TRAP_OF_MIMICRY_III               1073
+
+#define TRAP_OF_TERRAIN_FORCE             1074
 
 /*** General index values ***/
 

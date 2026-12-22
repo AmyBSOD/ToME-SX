@@ -232,3 +232,9 @@ W:E:111:13:185
 # Ignis Caldera
 W:E:112:36:170
 
+# Outer Space
+W:E:113:63:194
+
+# Atlantis
+W:E:114:12:177
+

@@ -23810,6 +23810,34 @@ bool player_activate_trap_type(s16b y, s16b x, object_type *i_ptr, s16b item)
 		}
 		break;
 
+	case TRAP_OF_TERRAIN_FORCE:
+		ident = TRUE;
+		fill_area_terrain(p_ptr->py, p_ptr->px, 6, FEAT_DMG_FORCE, 55);
+
+		msg_print("A force field has been erected!");
+
+		if (randint(5) == 1) {
+			ident = FALSE;
+			t_info[trap].ident = TRUE;
+
+			if ((item == -1) || (item == -2))
+			{
+				place_trap(y, x);
+				if (player_has_los_bold(y, x))
+				{
+					note_spot(y, x);
+					lite_spot(y, x);
+				}
+			}
+			else
+			{
+				/* re-trap the chest */
+				place_trap(y, x);
+			}
+			msg_print("You identified that trap as Force Field Trap.");
+		}
+		break;
+
 	case TRAP_OF_TERRAIN_MIND:
 		ident = TRUE;
 		fill_area_terrain(p_ptr->py, p_ptr->px, 8, FEAT_DMG_MIND, 65);

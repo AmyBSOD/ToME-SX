@@ -15,6 +15,8 @@ In order to revert back to the "standard" dungeon definition file:
 
 *Make sure you don't accidentally delete the "orig d_info.txt" file; it contains the original dungeon definitions!*
 
+It is intended that you run this utility before you start a character, and don't change the d_info.txt file after the character has been started because the dungeon towns are initialized upon starting a character, depending on which dungeons can have them. Changing the files while you have a character in progress can result in these towns erroring out. Once your character has died, you can roll up a new d_info.txt file (or revert to the default one) with no ill effects.
+
 The file tomedungeons.c contains the source code of this utility.
 The tomedung.exe is the compiled binary of this utility.
 

@@ -1686,6 +1686,35 @@ R:20:3
 M:AURA_FIRE | SUSCEP_COLD | RES_PLAS | R_CHAR_E | 
 S:BR_FIRE | BA_METE | 
 
+N:113:Outer Space
+D:Out:a wormhole leading into outer space.
+W:70:100:1:0:20:160
+L:183:97:120:1:113:2
+A:206:50:183:50:0:0:130:130
+O:5:5:0:50
+F:NO_BREATH | NO_RECALL |
+F:NO_STREAMERS | NO_SHAFT | 
+F:FILL_METHOD_2
+F:FINAL_GUARDIAN_7660 |
+R:50:0
+R:50:3
+M:CAN_FLY | RES_TELE | RES_NEXU | RES_WALL | RES_GRAV | 
+S:ROCKET | 
+
+N:114:Atlantis
+D:Atl:a path leading to an underwater world.
+W:80:100:1:0:14:160
+L:84:60:187:30:200:10
+A:211:80:84:10:56:10:227:238
+O:50:10:30:10
+F:NO_STREAMERS | FLAT | RANDOM_TOWNS | NO_RECALL | 
+F:FINAL_GUARDIAN_7661 | BIG | NO_SHAFT | 
+F:FILL_METHOD_3 | WATER_BREATH | 
+R:40:0
+R:60:3
+M:AQUATIC | CAN_SWIM | NONLIVING | RES_WATE | WILD_OCEAN | 
+S:BO_WATE | BA_WATE | BR_WATE | 
+
 # N:<index>:<name>
 # D:<3 letter short name>:<long name>
 # W:<min depth>:<max depth>:<min player level>:<next dungeon>:<min alloc>:<max alloc chance>

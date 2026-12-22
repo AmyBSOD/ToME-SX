@@ -7633,7 +7633,7 @@ void fill_area_random_terrain(int y1, int x1, int r, int terrchance)
 			/* Destroy "valid" grids */
 			if (cave_valid_bold(y, x) && magik(terrchance))
 			{
-				switch (randint(27)) {
+				switch (randint(30)) {
 
 					case 1:
 					default:
@@ -7716,6 +7716,15 @@ void fill_area_random_terrain(int y1, int x1, int r, int terrchance)
 						break;
 					case 27:
 						terraintype = FEAT_DMG_NUKE;
+						break;
+					case 28:
+						terraintype = FEAT_DMG_FORCE;
+						break;
+					case 29:
+						terraintype = FEAT_DMG_RADIOWAVE;
+						break;
+					case 30:
+						terraintype = FEAT_DMG_AMOEBAE;
 						break;
 
 				}

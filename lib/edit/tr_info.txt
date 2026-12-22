@@ -5443,6 +5443,11 @@ I:7:2:5:0:50:0d0:G
 D:This morphed you into something utterly horrible!
 F:FLOOR | CHEST | DOOR
 
+N:1074:Force Field Trap
+I:6:20:0:10:20:0d0:o
+D:Force fields are erected!
+F:FLOOR | CHEST | DOOR
+
 # I:diff:prob:another:pval:minlevel:damage:color
 # I:diff:prob:            :minlevel:      :color
 

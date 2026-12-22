@@ -131951,6 +131951,53 @@ S:CAUSE_4 | TPORT | DARKNESS | S_BEETLE |
 D:You're not going to be the first "hero" who underestimates this very thick 
 D:girl and her block-heeled combat boots which have both zippers and buckles. 
 
+N:7660:Rufus the Alien
+G:s:B
+I:140:75d100:20:120:80
+W:84:2:0:45000
+E:1:1:1:2:1:1
+O:50:0:50:0
+B:GAZE:EXP_80:5d5
+B:GAZE:EXP_80:5d5
+B:TOUCH:POISON:5d5
+B:TOUCH:POISON:5d5
+F:UNIQUE | MALE | CAN_SPEAK | RES_TELE | 
+F:FORCE_SLEEP | FORCE_MAXHP | 
+F:ONLY_ITEM | DROP_22 | DROP_32 | DROP_42 | DROP_GOOD | DROP_GREAT |
+F:SMART | COLD_BLOOD | OPEN_DOOR | BASH_DOOR | SPECIAL_GENE | DROP_RANDART | 
+F:EVIL | IM_FIRE | IM_COLD | IM_POIS | NO_THEFT | CAN_FLY | IM_ACID | 
+F:NO_CONF | NO_SLEEP | NO_FEAR | BASEANGBAND | NO_CUT | WEIRD_MIND | 
+F:RES_TELE | RES_DISE | NO_STUN | RES_TIME | RES_WALL | RES_GRAV | 
+F:RES_DARK | RES_NERV | 
+S:1_IN_2 | 
+S:TELE_TO | SLOW | SCARE | CAUSE_4 | BRAIN_SMASH | 
+S:BO_ICEE | BO_MANA | BA_WATE | BA_NETH | ROCKET | 
+S:S_HI_UNDEAD | ANIM_DEAD
+D:This evil dude is flying around with his UFO, firing deadly homing rockets 
+D:at you. 
+
+N:7661:Sabrina
+G:$:r
+I:133:50d500:20:66:0
+W:80:5:400:12000
+E:1:1:1:2:1:1
+O:0:0:0:0
+B:KICK:CONFUSE:10d16
+B:KICK:LOSE_STR:3d5
+B:KICK:LOSE_CON:3d5
+B:KICK:PARALYZE:3d5
+F:RES_CHAO | RES_WALL | CAN_SWIM | IM_COLD | RES_WATE | RES_MIND | POWERFUL | 
+F:ANIMAL | HAS_EGG | DROP_CORPSE | FEMALE | IM_FIRE | IM_POIS | RES_PLAS | 
+F:MORTAL | BASEANGBAND | ELDRITCH_HORROR | WEIRD_MIND | NO_FEAR | UNIQUE | 
+F:SPECIAL_GENE | DROP_RANDART | NO_THEFT | 
+S:1_IN_4 | 
+S:S_ANT | HASTE | BLINK | DARKNESS | FORGET | MIND_BLAST | BO_FIRE | BO_COLD |
+S:SCARE | SLOW | BR_INER | SHRIEK | TELE_AWAY | TPORT | BR_CHAO | BR_VENO | 
+S:BRAIN_SMASH | S_KIN | TRAPS | 
+D:She's so beautiful with her bright red block-heeled sandals that you can't 
+D:ever hope to defeat her. But you'll probably try anyway. Well, don't come 
+D:to me crying if you get your ass kicked. 
+
 
 
 
