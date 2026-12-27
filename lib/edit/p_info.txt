@@ -3674,7 +3674,20 @@ R:C:Warrior | Archer | Mage | Rogue | Priest | Loremaster
 R:k:+2500:+200:Spirituality
 R:k:-2500:-200:Magic
 
-R:N:43:Ice-Dwarf
+R:N:43:Illithid
+R:D:Monsters with horrible tentacles who suck out brains from
+R:D:intelligent lifeforms. They have very high intelligence.
+R:S:-4:10:3:-4:-6:-8:-1
+R:K:0:0:0:0:0:10:0:0
+R:P:9:120:0:95
+R:M:28:12:72:6:180:25:66:4:150:20
+R:E:1:1:1:2:0:1
+R:C:Warrior | Archer | Mage | Rogue | Priest | Loremaster
+R:R:1:0
+R:F:SUST_INT | RES_MIND
+R:k:+10000:+400:Clear-mind
+
+R:N:44:Ice-Dwarf
 R:D:They inhabit the cold northern regions of the world, they are very strong
 R:D:Miners and fighters of legend. These Dwarves stayed in the north since before the eldar
 R:D:came.They are stronger than normal dwarves.
@@ -3746,6 +3759,7 @@ S:A:DeathMold | Yeek | Wood-Elf | Maia | Ancipital | Dolgsman | Nomad |
 S:A:Gremlin | Centaur | Sea-Elf | Deep-Elf | Ice-Dwarf | Lizardman |
 S:A:Fawn | Satre | Giant | Dufflepud | Jotun | Asura | Atlantean | 
 S:A:Seelie-Fae | Unseelie-Fae | Steam-Mecha | Ogre | Daoine-Sidhe | 
+S:A:Illithid | 
 
 # Just a place holder, the actualy setting are done with corruptions, see
 # corrupt.lua and player.lua
@@ -3764,6 +3778,7 @@ S:A:DeathMold | Yeek | Wood-Elf | Maia | Ancipital | Dolgsman | Nomad |
 S:A:Gremlin | Centaur | Sea-Elf | Deep-Elf | Ice-Dwarf | Lizardman |
 S:A:Fawn | Satre | Giant | Dufflepud | Jotun | Asura | Atlantean | 
 S:A:Seelie-Fae | Unseelie-Fae | Steam-Mecha | Ogre | Daoine-Sidhe | 
+S:A:Illithid | 
 S:O:70:0:5d3
 S:O:70:32:2d3
 
@@ -3782,6 +3797,7 @@ S:A:DeathMold | Yeek | Wood-Elf | Maia | Ancipital | Dolgsman | Nomad |
 S:A:Gremlin | Centaur | Sea-Elf | Deep-Elf | Ice-Dwarf | Lizardman |
 S:A:Fawn | Satre | Giant | Dufflepud | Jotun | Asura | Atlantean | 
 S:A:Seelie-Fae | Unseelie-Fae | Steam-Mecha | Ogre | Daoine-Sidhe | 
+S:A:Illithid | 
 S:G:UNDEAD | NO_CUT | NO_FOOD | SEMI_WRAITH | NO_SUBRACE_CHANGE
 S:R:1:0
 S:F:SEE_INVIS | HOLD_LIFE | 
@@ -3810,6 +3826,7 @@ S:A:DeathMold | Yeek | Wood-Elf | Maia | Ancipital | Dolgsman | Nomad |
 S:A:Gremlin | Centaur | Sea-Elf | Deep-Elf | Ice-Dwarf | Lizardman |
 S:A:Fawn | Satre | Giant | Dufflepud | Jotun | Asura | Atlantean | 
 S:A:Seelie-Fae | Unseelie-Fae | Steam-Mecha | Ogre | Daoine-Sidhe | 
+S:A:Illithid | 
 S:G:UNDEAD | NO_CUT | NO_FOOD | NO_SUBRACE_CHANGE
 S:R:1:0
 S:F:SEE_INVIS | HOLD_LIFE | 
@@ -3839,6 +3856,7 @@ S:A:DeathMold | Yeek | Wood-Elf | Maia | Ancipital | Dolgsman | Nomad |
 S:A:Gremlin | Centaur | Sea-Elf | Deep-Elf | Ice-Dwarf | Lizardman |
 S:A:Fawn | Satre | Giant | Dufflepud | Jotun | Asura | Atlantean | 
 S:A:Seelie-Fae | Unseelie-Fae | Steam-Mecha | Ogre | Daoine-Sidhe | 
+S:A:Illithid | 
 S:G:UNDEAD | NO_FOOD | NO_SUBRACE_CHANGE
 S:R:1:0
 S:F:SEE_INVIS | HOLD_LIFE | 
@@ -3869,6 +3887,7 @@ S:A:DeathMold | Yeek | Wood-Elf | Maia | Ancipital | Dolgsman | Nomad |
 S:A:Gremlin | Centaur | Sea-Elf | Deep-Elf | Ice-Dwarf | Lizardman |
 S:A:Fawn | Satre | Giant | Dufflepud | Jotun | Asura | Atlantean | 
 S:A:Seelie-Fae | Unseelie-Fae | Steam-Mecha | Ogre | Daoine-Sidhe | 
+S:A:Illithid | 
 S:R:10:0
 S:F:RES_FEAR | 
 S:k:-200:+000:Disarming
@@ -3894,6 +3913,7 @@ S:A:DeathMold | Yeek | Wood-Elf | Maia | Ancipital | Dolgsman | Nomad |
 S:A:Gremlin | Centaur | Sea-Elf | Deep-Elf | Ice-Dwarf | Lizardman |
 S:A:Fawn | Satre | Giant | Dufflepud | Jotun | Asura | Atlantean | 
 S:A:Seelie-Fae | Unseelie-Fae | Steam-Mecha | Ogre | Daoine-Sidhe | 
+S:A:Illithid | 
 S:k:+500:+000:Disarming
 S:k:+1000:+000:Magic-Device
 S:k:+500:+000:Spirituality
@@ -3919,6 +3939,7 @@ S:A:DeathMold | Yeek | Wood-Elf | Maia | Ancipital | Dolgsman | Nomad |
 S:A:Gremlin | Centaur | Sea-Elf | Deep-Elf | Ice-Dwarf | Lizardman |
 S:A:Fawn | Satre | Giant | Dufflepud | Jotun | Asura | Atlantean | 
 S:A:Seelie-Fae | Unseelie-Fae | Steam-Mecha | Ogre | Daoine-Sidhe | 
+S:A:Illithid | 
 S:O:70:32:25d2
 S:O:70:12:25d3
 
@@ -3947,6 +3968,7 @@ S:A:DeathMold | Yeek | Wood-Elf | Maia | Ancipital | Dolgsman | Nomad |
 S:A:Gremlin | Centaur | Sea-Elf | Deep-Elf | Ice-Dwarf | Lizardman |
 S:A:Fawn | Satre | Giant | Dufflepud | Jotun | Asura | Atlantean | 
 S:A:Seelie-Fae | Unseelie-Fae | Steam-Mecha | Ogre | Daoine-Sidhe | 
+S:A:Illithid | 
 
 S:N:11:Knight
 S:D:A:Mounted soldiers.
@@ -3964,6 +3986,7 @@ S:A:DeathMold | Yeek | Wood-Elf | Maia | Ancipital | Dolgsman | Nomad |
 S:A:Gremlin | Centaur | Sea-Elf | Deep-Elf | Ice-Dwarf | Lizardman |
 S:A:Fawn | Satre | Giant | Dufflepud | Jotun | Asura | Atlantean | 
 S:A:Seelie-Fae | Unseelie-Fae | Steam-Mecha | Ogre | Daoine-Sidhe | 
+S:A:Illithid | 
 S:F:RES_FEAR
 S:k:+0:+200:Polearm-mastery
 S:k:+0:-200:Archery
@@ -4005,6 +4028,7 @@ S:A:DeathMold | Yeek | Wood-Elf | Maia | Ancipital | Dolgsman | Nomad |
 S:A:Gremlin | Centaur | Sea-Elf | Deep-Elf | Ice-Dwarf | Lizardman |
 S:A:Fawn | Satre | Giant | Dufflepud | Jotun | Asura | Atlantean | 
 S:A:Seelie-Fae | Unseelie-Fae | Steam-Mecha | Ogre | Daoine-Sidhe | 
+S:A:Illithid | 
 
 S:N:13:Herald
 S:D:B:Herald Angels have the Archangel Gabriel as patron.  They are more charismatic 
@@ -4022,6 +4046,7 @@ S:A:DeathMold | Yeek | Wood-Elf | Maia | Ancipital | Dolgsman | Nomad |
 S:A:Gremlin | Centaur | Sea-Elf | Deep-Elf | Ice-Dwarf | Lizardman |
 S:A:Fawn | Satre | Giant | Dufflepud | Jotun | Asura | Atlantean | 
 S:A:Seelie-Fae | Unseelie-Fae | Steam-Mecha | Ogre | Daoine-Sidhe | 
+S:A:Illithid | 
 S:G:NO_SUBRACE_CHANGE |
 S:R:1:0
 S:F:RES_SOUND | SUST_CHR 
