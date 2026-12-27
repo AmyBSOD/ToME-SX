@@ -414,6 +414,8 @@ threatens to report you to the principal.
 
 N:1100:Katia
 N:5362:Little Katia
+N:7663:Katia
+N:7664:Little Katia
 4
 starts scratching your legs with her block-heeled combat boots.
 produces charming noises with her butt.
@@ -513,6 +515,8 @@ seems about to give up the ghost.
 
 N:1717:Nelly
 N:5368:Nellina
+N:7674:Nelly
+N:7675:Nellina
 4
 shakes her fists.
 threatens to crush you.
@@ -523,6 +527,8 @@ is surprised that she has found her match.
 
 N:1718:Nora
 N:5369:Noko
+N:7676:Nora
+N:7677:Noko
 4
 announces 'I don't eat too little. But you, adventurer, eat too much.'
 complains about being too fat.
@@ -829,6 +835,7 @@ screams 'That's unfair!! I don't like your behavior at all!'
 
 N:5409:Beardez
 N:5410:Bearthez
+N:7660:Rufus the Alien
 2
 shouts 'Die!'
 shouts 'You will die!'

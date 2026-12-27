@@ -62273,7 +62273,7 @@ F:HAS_EGG | DROP_CORPSE | FEMALE | ATTR_MULTI | FORCE_MAXHP | FRIENDS |
 F:BASH_DOOR | MORTAL | BASEANGBAND | COLD_BLOOD | WEIRD_MIND | POWERFUL | 
 F:TAKE_ITEM | DRAGON | EVIL | IM_ELEC | IM_FIRE | IM_COLD | NO_CONF | 
 F:REFLECTING | MOVE_BODY | IM_ACID | RES_TELE | RES_NEXU | RES_WATE | NO_FEAR | 
-F:NO_STUN | NO_SLEEP | RES_NERV | 
+F:RES_INER | RES_TIME | RES_GRAV | RES_WALL | NO_STUN | NO_SLEEP | RES_NERV | 
 S:1_IN_5 | 
 S:BR_ELEC | BR_NETH | BR_DARK | BR_SOUN | BR_INER | BR_WALL | BR_MANA | BR_DISI | 
 S:BA_MANA | BRAIN_SMASH | CAUSE_4 | FORGET | 
@@ -131997,6 +131997,738 @@ S:BRAIN_SMASH | S_KIN | TRAPS |
 D:She's so beautiful with her bright red block-heeled sandals that you can't 
 D:ever hope to defeat her. But you'll probably try anyway. Well, don't come 
 D:to me crying if you get your ass kicked. 
+
+N:7662:Course moss
+G:;:g
+I:120:6d9:30:1:5
+W:25:2:0:70
+E:0:0:0:0:0:0
+O:0:0:0:0
+B:HIT:NEXUS:1d8
+B:HIT:NEXUS:1d8
+F:FORCE_SLEEP | NEVER_MOVE | BASEANGBAND | RES_GRAV | 
+F:STUPID | COLD_BLOOD | EMPTY_MIND | IM_POIS | 
+F:NO_CUT | NO_FEAR | NO_STUN | NO_CONF | NO_SLEEP |
+S:1_IN_4 |
+S:BR_NEXU | TELE_TO | TELE_AWAY | TELE_LEVEL | 
+D:A mass of green vegetation. It usually grows near train stations.
+
+# more sentient shoes, by Amy
+
+N:7663:Katia
+G:I:o
+I:130:50d120:30:220:0
+W:80:1:200:50000
+E:1:1:1:2:1:1
+O:0:0:0:0
+B:HIT:INSANITY:10d15
+B:HIT:DISEASE:10d15
+B:HIT:VENOM:8d12
+F:WILD_TOO | WILD_WOOD | WILD_GRASS | UNIQUE | WILD_OCEAN | REVBOSS | 
+F:CAN_SWIM | EVIL | WILD_SWAMP | WILD_MOUNTAIN | WILD_WASTE | WILD_SHORE | 
+F:RES_INER | ANIMAL | DROP_CORPSE | FEMALE | IM_ELEC | IM_ACID | NO_SLEEP | 
+F:MORTAL | BASEANGBAND | NO_FEAR | NO_STUN | IM_POIS | CAN_SPEAK | RES_NERV | 
+F:IM_FIRE | RES_WATE | RES_PLAS | RES_DISE | RES_SOUN | ELDRITCH_HORROR | 
+S:1_IN_2
+S:S_BUG | S_RNG | BR_VENO | BR_LITE | 
+D:Ha-ha, you cannot defeat the little girl! She'll constantly tease you with her 
+D:sexiness while scratching wonderfully pretty wounds on your legs with her 
+D:super erotic block-heeled combat boots! 
+
+N:7664:Little Katia
+G:I:o
+I:130:50d120:30:220:0
+W:80:1:200:50000
+E:1:1:1:2:1:1
+O:0:0:0:0
+B:HIT:INSANITY:10d15
+B:HIT:DISEASE:10d15
+B:HIT:VENOM:8d12
+F:WILD_TOO | WILD_WOOD | WILD_GRASS | UNIQUE | WILD_OCEAN |  
+F:CAN_SWIM | EVIL | WILD_SWAMP | WILD_MOUNTAIN | WILD_WASTE | WILD_SHORE | 
+F:RES_INER | ANIMAL | DROP_CORPSE | FEMALE | IM_ELEC | IM_ACID | NO_SLEEP | 
+F:MORTAL | BASEANGBAND | NO_FEAR | NO_STUN | IM_POIS | CAN_SPEAK | RES_NERV | 
+F:IM_FIRE | RES_WATE | RES_PLAS | RES_DISE | RES_SOUN | ELDRITCH_HORROR | 
+S:1_IN_2
+S:S_BUG | S_RNG | BR_VENO | BR_LITE | 
+D:Ha-ha, you cannot defeat the little girl! She'll constantly tease you with her 
+D:sexiness while scratching wonderfully pretty wounds on your legs with her 
+D:super erotic block-heeled combat boots! 
+
+N:7665:Kerstin
+G:b:b
+I:144:60d80:12:170:50
+W:80:5:150:10000
+E:1:1:1:2:1:1
+O:0:0:0:0
+B:KICK:SHATTER:8d8
+B:KICK:EXP_80:8d8
+B:KICK:DISEASE:8d8
+B:KICK:HURT:16d16
+F:NO_SLEEP | WILD_TOO | WILD_TOWN | WILD_GRASS | 
+F:RES_INER | RES_SOUN | IM_FIRE | IM_ELEC | RES_PLAS | 
+F:CAN_FLY | WEIRD_MIND | BASH_DOOR | RES_NEXU | 
+F:ANIMAL | IM_COLD | IM_POIS | FEMALE | HAS_EGG | REGENERATE | 
+F:MORTAL | BASEANGBAND | IM_ACID | DROP_CORPSE | REFLECTING | 
+F:RES_WALL | RES_GRAV | NO_CONF | NO_FEAR | NO_STUN | RES_MIND | 
+F:RES_WATE | RES_ETHE | 
+S:1_IN_3 | 
+S:BR_POIS | BR_NETH | BR_NEXU | BR_CHAO | BR_TIME | BR_SHAR | 
+S:BA_POIS | CAUSE_3 | MIND_BLAST | BO_MANA | BO_PLAS | BLIND | CONF
+S:HOLD | HASTE | HEAL | TELE_TO | TRAPS | FORGET | PERFUME | 
+D:A super cute female leather sneaker which knows martial arts and 
+D:will bludgeon any adventurer who underestimates her. Plus they 
+D:also spread an incredibly lovely odor that you cannot resist! 
+
+N:7666:Kerstin
+G:b:b
+I:144:60d80:12:170:50
+W:80:100:150:10000
+E:1:1:1:2:1:1
+O:0:0:0:0
+B:KICK:SHATTER:8d8
+B:KICK:EXP_80:8d8
+B:KICK:DISEASE:8d8
+B:KICK:HURT:16d16
+F:NO_SLEEP | WILD_TOO | WILD_TOWN | WILD_GRASS | 
+F:RES_INER | RES_SOUN | IM_FIRE | IM_ELEC | RES_PLAS | 
+F:CAN_FLY | WEIRD_MIND | BASH_DOOR | RES_NEXU | 
+F:ANIMAL | IM_COLD | IM_POIS | FEMALE | HAS_EGG | REGENERATE | 
+F:MORTAL | BASEANGBAND | IM_ACID | DROP_CORPSE | REFLECTING | 
+F:RES_WALL | RES_GRAV | NO_CONF | NO_FEAR | NO_STUN | RES_MIND | 
+F:RES_WATE | RES_ETHE | 
+S:1_IN_3 | 
+S:BR_POIS | BR_NETH | BR_NEXU | BR_CHAO | BR_TIME | BR_SHAR | 
+S:BA_POIS | CAUSE_3 | MIND_BLAST | BO_MANA | BO_PLAS | BLIND | CONF
+S:HOLD | HASTE | HEAL | TELE_TO | TRAPS | FORGET | PERFUME | 
+S:MULTIPLY
+D:A super cute female leather sneaker which knows martial arts and 
+D:will bludgeon any adventurer who underestimates her. Plus they 
+D:also spread an incredibly lovely odor that you cannot resist! 
+
+N:7667:Eveline
+G:v:u
+I:142:55d80:100:100:0
+W:78:5:50:9600
+E:1:1:1:2:1:1
+O:0:0:0:0
+B:KICK:TIME:12d12
+B:KICK:UN_POWER:12d12
+B:KICK:ETHER:5d5
+F:RES_LITE | RAND_50 | RAND_25 | IM_COLD | IM_ELEC | RES_SOUN | 
+F:EMPTY_MIND | BASH_DOOR | POWERFUL | CAN_FLY | WILD_TOO | WILD_SHORE | 
+F:WILD_WASTE | IM_ACID | NO_CONF | NO_STUN | RES_WATE | FEMALE | HAS_EGG | 
+F:NO_SLEEP | NO_FEAR | NONLIVING | BASEANGBAND | DROP_CORPSE | NO_CUT | RES_ETHE |
+S:1_IN_5 | 
+S:BR_TIME | BR_WALL | BR_INER | BR_CHAO | BR_ETHE | 
+D:Get ready to be whacked over the head by this cute wedge sandal over and over. 
+D:She loves to hurt you, and will be very happy if you break down unconscious. 
+
+N:7668:Eveline
+G:v:u
+I:142:55d80:100:100:0
+W:78:100:50:9600
+E:1:1:1:2:1:1
+O:0:0:0:0
+B:KICK:TIME:12d12
+B:KICK:UN_POWER:12d12
+B:KICK:ETHER:5d5
+F:RES_LITE | RAND_50 | RAND_25 | IM_COLD | IM_ELEC | RES_SOUN | 
+F:EMPTY_MIND | BASH_DOOR | POWERFUL | CAN_FLY | WILD_TOO | WILD_SHORE | 
+F:WILD_WASTE | IM_ACID | NO_CONF | NO_STUN | RES_WATE | FEMALE | HAS_EGG | 
+F:NO_SLEEP | NO_FEAR | NONLIVING | BASEANGBAND | DROP_CORPSE | NO_CUT | RES_ETHE |
+S:1_IN_5 | 
+S:BR_TIME | BR_WALL | BR_INER | BR_CHAO | BR_ETHE | 
+S:MULTIPLY
+D:Get ready to be whacked over the head by this cute wedge sandal over and over. 
+D:She loves to hurt you, and will be very happy if you break down unconscious. 
+
+N:7669:Sueschen
+G:L:D
+I:125:50d100:100:120:70
+W:80:5:500:11000
+E:1:1:1:2:1:1
+O:0:0:0:0
+B:KICK:HURT:15d20
+B:KICK:EAT_ITEM:15d1
+B:KICK:SOUND:5d5
+F:BASH_DOOR | POWERFUL | WILD_TOO | WILD_TOWN | WILD_WOOD | WILD_MOUNTAIN | 
+F:FEMALE | HAS_EGG | CAN_SWIM | SMART | TAKE_ITEM | UNDEAD | EVIL | 
+F:NO_SLEEP | NONLIVING | BASEANGBAND | DROP_CORPSE | IM_COLD | IM_POIS | 
+F:RES_LITE | RES_GRAV | RES_DARK | RES_NETH | RES_PLAS | RES_DISE | RES_MIND | 
+S:1_IN_5 | 
+S:ROCKET | BR_MANA | BA_MANA | DRAIN_MANA | CAUSE_3 | TELE_AWAY | S_MONSTER | 
+S:S_UNDEAD | 
+D:You will be repeatedly kicked in the back of your head by the wonderfully 
+D:fleecy block heels of this black combat boot, unless you do the smart thing 
+D:and flee. 
+
+N:7670:Maurah
+G:D:o
+I:130:80d100:200:120:0
+W:80:5:2000:28000
+E:1:1:1:2:1:1
+O:0:0:0:0
+B:KICK:DISEASE:12d16
+B:KICK:LOSE_ALL:5d5
+B:KICK:NEXUS:8d8
+F:OPEN_DOOR | WILD_TOO | WILD_OCEAN | WILD_WOOD | WILD_MOUNTAIN | 
+F:FEMALE | HAS_EGG | WEIRD_MIND | ELDRITCH_HORROR | MOVE_BODY | KILL_ITEM | 
+F:BASEANGBAND | DROP_CORPSE | EVIL | DEMON | IM_POIS | CAN_SWIM | RES_WATE | 
+F:RES_WALL | RES_GRAV | RES_NEXU | NO_FEAR | NO_SLEEP | REFLECTING | 
+F:IM_FIRE | RES_LITE | RES_SOUN | RES_INER | RES_SHAR | 
+S:1_IN_2 | 
+S:TELE_LEVEL | BR_NEXU | 
+D:These lovely girl hugging boots don't like your presence. They want to 
+D:make you go away, and if you don't leave, they'll have no other choice but 
+D:to break your puny legs! 
+
+N:7671:Maurah
+G:D:o
+I:130:80d100:200:120:0
+W:80:100:2000:28000
+E:1:1:1:2:1:1
+O:0:0:0:0
+B:KICK:DISEASE:12d16
+B:KICK:LOSE_ALL:5d5
+B:KICK:NEXUS:8d8
+F:OPEN_DOOR | WILD_TOO | WILD_OCEAN | WILD_WOOD | WILD_MOUNTAIN | 
+F:FEMALE | HAS_EGG | WEIRD_MIND | ELDRITCH_HORROR | MOVE_BODY | KILL_ITEM | 
+F:BASEANGBAND | DROP_CORPSE | EVIL | DEMON | IM_POIS | CAN_SWIM | RES_WATE | 
+F:RES_WALL | RES_GRAV | RES_NEXU | NO_FEAR | NO_SLEEP | REFLECTING | 
+F:IM_FIRE | RES_LITE | RES_SOUN | RES_INER | RES_SHAR | 
+S:1_IN_2 | 
+S:TELE_LEVEL | BR_NEXU | 
+S:MULTIPLY
+D:These lovely girl hugging boots don't like your presence. They want to 
+D:make you go away, and if you don't leave, they'll have no other choice but 
+D:to break your puny legs! 
+
+N:7672:Conny
+G:U:D
+I:140:100d120:50:180:0
+W:90:5:2000:22000
+E:1:1:1:2:1:1
+O:0:0:0:0
+B:KICK:SHARDS:70d3
+F:WILD_TOO | WILD_MOUNTAIN | WILD_VOLCANO | KILL_TREES | COLD_BLOOD | WEIRD_MIND | 
+F:HAS_EGG | DROP_CORPSE | FEMALE | ELDRITCH_HORROR | TROLL | EVIL | IM_COLD | 
+F:OPEN_DOOR | NONLIVING | BASEANGBAND | IM_ELEC | IM_POIS | RES_NETH | RES_NEXU | 
+F:RES_WALL | NO_FEAR | NO_STUN | KILL_ITEM | RES_NERV | NO_CUT | REGENERATE | 
+F:IM_ACID | RES_DISE | RES_DARK | 
+S:1_IN_5 | 
+S:ARROW_3 | ARROW_4 | BR_POIS | BR_SOUN | BR_GRAV | BA_WATE | BRAIN_SMASH | 
+S:CAUSE_4 | TPORT | DARKNESS | S_BEETLE | BR_SHAR | 
+D:Now you're getting the full program. Massive block heels, razor-sharp buckles 
+D:and bloodthirsty long zippers are waiting to go ham on your legs, and they will 
+D:scratch the deepest wounds you've ever received. Does that sound like fun? :-) 
+
+N:7673:Conny
+G:U:D
+I:140:100d120:50:180:0
+W:90:100:2000:22000
+E:1:1:1:2:1:1
+O:0:0:0:0
+B:KICK:SHARDS:70d3
+F:WILD_TOO | WILD_MOUNTAIN | WILD_VOLCANO | KILL_TREES | COLD_BLOOD | WEIRD_MIND | 
+F:HAS_EGG | DROP_CORPSE | FEMALE | ELDRITCH_HORROR | TROLL | EVIL | IM_COLD | 
+F:OPEN_DOOR | NONLIVING | BASEANGBAND | IM_ELEC | IM_POIS | RES_NETH | RES_NEXU | 
+F:RES_WALL | NO_FEAR | NO_STUN | KILL_ITEM | RES_NERV | NO_CUT | REGENERATE | 
+F:IM_ACID | RES_DISE | RES_DARK | 
+S:1_IN_5 | 
+S:ARROW_3 | ARROW_4 | BR_POIS | BR_SOUN | BR_GRAV | BA_WATE | BRAIN_SMASH | 
+S:CAUSE_4 | TPORT | DARKNESS | S_BEETLE | BR_SHAR | 
+S:MULTIPLY
+D:Now you're getting the full program. Massive block heels, razor-sharp buckles 
+D:and bloodthirsty long zippers are waiting to go ham on your legs, and they will 
+D:scratch the deepest wounds you've ever received. Does that sound like fun? :-) 
+
+N:7674:Nelly
+G:D:R
+I:155:100d200:50:145:30
+W:90:5:5000:30000
+E:1:1:1:2:1:1
+O:0:0:0:0
+B:KICK:COLD:12d12
+B:KICK:EXP_40:12d12
+B:KICK:SHARDS:30d1
+F:FEMALE | WILD_TOO | DROP_CORPSE | CAN_SPEAK | CAN_SWIM | ESCORT | 
+F:DROP_22 | BASEANGBAND | UNIQUE | REGENERATE | DRAGON | NO_SLEEP | 
+F:RES_INER | RES_WALL | OPEN_DOOR | REVBOSS | RES_NERV | 
+F:IM_COLD | RES_PLAS | NO_FEAR | NO_CONF | RES_SHAR | RES_ETHE | 
+S:1_IN_5 | 
+S:DRAIN_MANA | BO_MANA | HOLD | 
+D:This beautiful bundle girl weighs 120 kg and will crush you underneath 
+D:the weight of her body. Oh yeah, you will be knocked out, unless you're 
+D:very careful. And remember that being knocked out is a death sentence, 
+D:since you won't get up before you die. 
+
+N:7675:Nellina
+G:D:R
+I:155:100d200:50:145:30
+W:90:5:5000:30000
+E:1:1:1:2:1:1
+O:0:0:0:0
+B:KICK:COLD:12d12
+B:KICK:EXP_40:12d12
+B:KICK:SHARDS:30d1
+F:FEMALE | WILD_TOO | DROP_CORPSE | CAN_SPEAK | CAN_SWIM | ESCORT | 
+F:DROP_22 | BASEANGBAND | UNIQUE | REGENERATE | DRAGON | NO_SLEEP | 
+F:RES_INER | RES_WALL | OPEN_DOOR |  RES_NERV | 
+F:IM_COLD | RES_PLAS | NO_FEAR | NO_CONF | RES_SHAR | RES_ETHE | 
+S:1_IN_5 | 
+S:DRAIN_MANA | BO_MANA | HOLD | 
+D:This beautiful bundle girl weighs 120 kg and will crush you underneath 
+D:the weight of her body. Oh yeah, you will be knocked out, unless you're 
+D:very careful. And remember that being knocked out is a death sentence, 
+D:since you won't get up before you die. 
+
+N:7676:Nora
+G:j:D
+I:145:80d100:50:170:40
+W:80:5:3:16000
+E:1:1:1:2:1:1
+O:0:0:0:0
+B:KICK:EAT_FOOD:12d14
+B:KICK:EAT_FOOD
+B:KICK:EAT_FOOD
+B:KICK:INSANITY:8d11
+F:FORCE_SLEEP | FORCE_MAXHP | FEMALE | WILD_TOO | WILD_TOWN | WILD_SHORE | 
+F:ONLY_ITEM | DROP_32 | NONLIVING | BASEANGBAND | UNIQUE | WILD_OCEAN | 
+F:OPEN_DOOR | BASH_DOOR | POWERFUL | NO_STUN | CAN_SPEAK | DROP_CORPSE | 
+F:EVIL | DEMON | IM_POIS | NO_CONF | NO_SLEEP | IM_FIRE | RES_NETH
+F:WILD_VOLCANO | WILD_MOUNTAIN | CAN_SWIM | ESCORTS | SMART | COLD_BLOOD | 
+F:EMPTY_MIND | ELDRITCH_HORROR | TAKE_ITEM | KILL_BODY | UNDEAD | RES_WATE | 
+F:RES_DISE | NO_FEAR | NO_STUN | REVBOSS | RES_NERV | REGENERATE | 
+F:IM_COLD | RES_DARK | 
+S:1_IN_3 | 
+S:BR_DISE | DRAIN_MANA | BRAIN_SMASH | BO_WATE | FORGET | S_MONSTERS | BR_NETH | 
+S:BA_CHAO | BR_DISI | CAUSE_4 | HEAL | TPORT | S_KIN | S_UNDEAD | S_WORM | 
+S:BR_AMEB | 
+D:The personification of anorexia. Careful, it may be contagious, so keep 
+D:away from her at all costs. Also, she'll push you through the area with 
+D:her very fluffy (or fleecy) combat boot heels and you'll be bludgeoned before 
+D:you know it! 
+
+N:7677:Noko
+G:j:D
+I:145:80d100:50:170:40
+W:80:5:3:16000
+E:1:1:1:2:1:1
+O:0:0:0:0
+B:KICK:EAT_FOOD:12d14
+B:KICK:EAT_FOOD
+B:KICK:EAT_FOOD
+B:KICK:INSANITY:8d11
+F:FORCE_SLEEP | FORCE_MAXHP | FEMALE | WILD_TOO | WILD_TOWN | WILD_SHORE | 
+F:ONLY_ITEM | DROP_32 | NONLIVING | BASEANGBAND | UNIQUE | WILD_OCEAN | 
+F:OPEN_DOOR | BASH_DOOR | POWERFUL | NO_STUN | CAN_SPEAK | DROP_CORPSE | 
+F:EVIL | DEMON | IM_POIS | NO_CONF | NO_SLEEP | IM_FIRE | RES_NETH
+F:WILD_VOLCANO | WILD_MOUNTAIN | CAN_SWIM | ESCORTS | SMART | COLD_BLOOD | 
+F:EMPTY_MIND | ELDRITCH_HORROR | TAKE_ITEM | KILL_BODY | UNDEAD | RES_WATE | 
+F:RES_DISE | NO_FEAR | NO_STUN | RES_NERV | REGENERATE | 
+F:IM_COLD | RES_DARK | 
+S:1_IN_3 | 
+S:BR_DISE | DRAIN_MANA | BRAIN_SMASH | BO_WATE | FORGET | S_MONSTERS | BR_NETH | 
+S:BA_CHAO | BR_DISI | CAUSE_4 | HEAL | TPORT | S_KIN | S_UNDEAD | S_WORM | 
+S:BR_AMEB | 
+D:The personification of anorexia. Careful, it may be contagious, so keep 
+D:away from her at all costs. Also, she'll push you through the area with 
+D:her very fluffy (or fleecy) combat boot heels and you'll be bludgeoned before 
+D:you know it! 
+
+N:7678:Sophia
+G:W:o
+I:138:100d90:30:138:0
+W:90:5:2500:10000
+E:1:1:1:2:1:1
+O:0:0:0:0
+B:KICK:TERRIFY:10d12
+B:KICK:LOSE_CON:10d12
+B:KICK:SHARDS:20d6
+F:WILD_TOO | WILD_WOOD | WILD_MOUNTAIN | WILD_VOLCANO | SMART | TAKE_ITEM | 
+F:HAS_EGG | DROP_CORPSE | FEMALE | DRAGON | EVIL | IM_ELEC | IM_COLD | 
+F:BASH_DOOR | MORTAL | BASEANGBAND | RES_PLAS | RES_NEXU | NO_FEAR | NO_CONF | 
+F:RES_INER | RES_SOUN | RES_LITE | NO_SLEEP | AURA_ELEC | RES_NERV | 
+F:ELDRITCH_HORROR | REFLECTING | IM_ACID | IM_POIS | RES_TELE | RES_WATE | 
+F:NO_CUT | RES_TIME | RES_CHAO | RES_ETHE | RES_MIND | 
+S:1_IN_4 | 
+S:ARROW_4 | BR_ELEC | BR_CHAO | MIND_BLAST | BO_ELEC | HASTE | S_HOUND | 
+S:BR_SHAR | CAUSE_4 | 
+D:The stiletto heels of this pretty lady shoe look very dangerous. And they 
+D:really want to see your blood, too. Are you ready to see the cute heel tips 
+D:get very blood-smeared? Because they will, once they touch your legs and 
+D:start scratching up and down with fervor. 
+
+N:7679:Sing
+G:V:R
+I:135:80d120:27:160:30
+W:80:5:3400:8500
+E:1:1:1:2:1:1
+O:0:0:0:0
+B:KICK:EXP_80:8d10
+B:KICK:EXP_80:8d10
+B:KICK:EAT_FOOD:4d10
+B:KICK:EAT_ITEM:4d10
+F:WILD_TOO | WILD_TOWN | WILD_WASTE | WILD_WOOD | WILD_MOUNTAIN | WILD_GRASS | 
+F:HAS_EGG | DROP_CORPSE | FEMALE | CAN_SWIM | FORCE_SLEEP | COLD_BLOOD | 
+F:OPEN_DOOR | NONLIVING | BASEANGBAND | INVISIBLE | WEIRD_MIND | POWERFUL | 
+F:ELDRITCH_HORROR | TAKE_ITEM | UNDEAD | EVIL | IM_COLD | IM_POIS | RES_NETH | 
+F:RES_SOUN | RES_DARK | NO_SLEEP | REGENERATE | INVISIBLE | 
+F:IM_FIRE | RES_PLAS | RES_DISE | NO_FEAR | NO_STUN | NO_CUT | RES_GRAV | 
+S:1_IN_2 | 
+S:BA_NETH | BRAIN_SMASH | BR_NETH | 
+D:Yaaaaaaaaaay, a red and black platform girl boot! She looks cuuuuuuute! 
+D:Oh wait... how are they draining your life?! Ack, these things are deadly! 
+D:Run for your life!! 
+
+N:7680:Sing
+G:V:R
+I:135:80d120:27:160:30
+W:80:100:3400:8500
+E:1:1:1:2:1:1
+O:0:0:0:0
+B:KICK:EXP_80:8d10
+B:KICK:EXP_80:8d10
+B:KICK:EAT_FOOD:4d10
+B:KICK:EAT_ITEM:4d10
+F:WILD_TOO | WILD_TOWN | WILD_WASTE | WILD_WOOD | WILD_MOUNTAIN | WILD_GRASS | 
+F:HAS_EGG | DROP_CORPSE | FEMALE | CAN_SWIM | FORCE_SLEEP | COLD_BLOOD | 
+F:OPEN_DOOR | NONLIVING | BASEANGBAND | INVISIBLE | WEIRD_MIND | POWERFUL | 
+F:ELDRITCH_HORROR | TAKE_ITEM | UNDEAD | EVIL | IM_COLD | IM_POIS | RES_NETH | 
+F:RES_SOUN | RES_DARK | NO_SLEEP | REGENERATE | INVISIBLE | 
+F:IM_FIRE | RES_PLAS | RES_DISE | NO_FEAR | NO_STUN | NO_CUT | RES_GRAV | 
+S:1_IN_2 | 
+S:BA_NETH | BRAIN_SMASH | BR_NETH | 
+S:MULTIPLY
+D:Yaaaaaaaaaay, a red and black platform girl boot! She looks cuuuuuuute! 
+D:Oh wait... how are they draining your life?! Ack, these things are deadly! 
+D:Run for your life!! 
+
+N:7681:Ruea
+G:r:o
+I:138:55d90:25:130:10
+W:90:5:200:15000
+E:1:1:1:2:1:1
+O:0:0:0:0
+B:KICK:POISON:18d18
+B:KICK:LOSE_ALL:6d9
+B:KICK:DISEASE:6d9
+B:KICK:SHARDS:10d10
+F:WILD_TOO | WILD_WOOD | REFLECTING | COLD_BLOOD | EVIL | IM_POIS | 
+F:CAN_SWIM | NO_FEAR | IM_FIRE | RES_TELE | RES_WATE | RES_PLAS | 
+F:ANIMAL | HAS_EGG | DROP_CORPSE | FEMALE | RES_TIME | RES_LITE | 
+F:RES_SOUN | RES_INER | MORTAL | BASEANGBAND | RES_WALL | RES_NERV | 
+F:RES_ETHE | ELDRITCH_HORROR | 
+S:1_IN_5 | 
+S:ARROW_4 | BR_POIS | BR_GRAV | BR_SOUN | MIND_BLAST | CAUSE_3 | CAUSE_4 | 
+S:HOLD | TRAPS | BR_SHAR | BR_MIND | 
+D:If you underestimate this turkish combat boot with beautiful orange-colored 
+D:stiletto heel, they will scratch lethal wounds on your legs. And they will 
+D:only stop once they've fatally wounded you, so you should flee while you can. 
+
+N:7682:Ruea
+G:r:o
+I:138:55d90:25:130:10
+W:90:100:200:15000
+E:1:1:1:2:1:1
+O:0:0:0:0
+B:KICK:POISON:18d18
+B:KICK:LOSE_ALL:6d9
+B:KICK:DISEASE:6d9
+B:KICK:SHARDS:10d10
+F:WILD_TOO | WILD_WOOD | REFLECTING | COLD_BLOOD | EVIL | IM_POIS | 
+F:CAN_SWIM | NO_FEAR | IM_FIRE | RES_TELE | RES_WATE | RES_PLAS | 
+F:ANIMAL | HAS_EGG | DROP_CORPSE | FEMALE | RES_TIME | RES_LITE | 
+F:RES_SOUN | RES_INER | MORTAL | BASEANGBAND | RES_WALL | RES_NERV | 
+F:RES_ETHE | ELDRITCH_HORROR | 
+S:1_IN_5 | 
+S:ARROW_4 | BR_POIS | BR_GRAV | BR_SOUN | MIND_BLAST | CAUSE_3 | CAUSE_4 | 
+S:HOLD | TRAPS | BR_SHAR | BR_MIND | 
+S:MULTIPLY
+D:If you underestimate this turkish combat boot with beautiful orange-colored 
+D:stiletto heel, they will scratch lethal wounds on your legs. And they will 
+D:only stop once they've fatally wounded you, so you should flee while you can. 
+
+N:7683:Katrin
+G:r:b
+I:145:150d60:25:150:10
+W:99:5:200:10000
+E:1:1:1:2:1:1
+O:0:0:0:0
+B:KICK:SHARDS:13d13
+B:KICK:PARALYZE:1d15
+B:KICK:ABOMINATION:1d15
+B:KICK:RAGNAROK:15d1
+F:WILD_TOO | SMART | INVISIBLE | IM_ELEC | RES_TELE | RES_PLAS | 
+F:CAN_SWIM | RES_NEXU | RES_DISE | NO_FEAR | NO_SLEEP | NO_STUN | 
+F:RES_SOUN | RES_INER | RES_SHAR | ANIMAL | HAS_EGG | DROP_CORPSE | FEMALE |
+F:MORTAL | BASEANGBAND | RES_NERV | ELDRITCH_HORROR | REFLECTING | 
+F:IM_ACID | RES_NETH | RES_WATE | RES_TIME | RES_LITE | RES_CHAO | 
+F:RES_WALL | RES_DARK | RES_ETHE | RES_MIND | 
+S:1_IN_5 | 
+S:BR_SHAR | BR_ELEC | BR_DARK | BR_DISE | BR_NEXU | BA_DARK | HOLD | HOLD | TRAPS | 
+S:S_DRAGON | S_RANDOM | HAND_DOOM | BR_NUKE | 
+D:This is the end, the dancing shoe you see here will trigger the apocalypse. 
+D:And there's nothing you can do about it. Yes, savor the moment, because the world 
+D:will end because of a harmless-looking girl shoe. 
+
+N:7684:Katrin
+G:r:b
+I:145:150d60:25:150:10
+W:99:25:200:10000
+E:1:1:1:2:1:1
+O:0:0:0:0
+B:KICK:SHARDS:13d13
+B:KICK:PARALYZE:1d15
+B:KICK:ABOMINATION:1d15
+B:KICK:RAGNAROK:15d1
+F:WILD_TOO | SMART | INVISIBLE | IM_ELEC | RES_TELE | RES_PLAS | 
+F:CAN_SWIM | RES_NEXU | RES_DISE | NO_FEAR | NO_SLEEP | NO_STUN | 
+F:RES_SOUN | RES_INER | RES_SHAR | ANIMAL | HAS_EGG | DROP_CORPSE | FEMALE |
+F:MORTAL | BASEANGBAND | RES_NERV | ELDRITCH_HORROR | REFLECTING | 
+F:IM_ACID | RES_NETH | RES_WATE | RES_TIME | RES_LITE | RES_CHAO | 
+F:RES_WALL | RES_DARK | RES_ETHE | RES_MIND | DEATH_ORB | 
+S:1_IN_5 | 
+S:BR_SHAR | BR_ELEC | BR_DARK | BR_DISE | BR_NEXU | BA_DARK | HOLD | HOLD | TRAPS | 
+S:S_DRAGON | S_RANDOM | HAND_DOOM | BR_NUKE | 
+D:A dancing shoe with the power to end the world. Your magic also happens to be 
+D:completely ineffecitve against her. But at least she seems to not want to act 
+D:unless you're close by, so you should probably get away... 
+
+N:7685:Dora
+G:$:u
+I:138:90d90:70:90:0
+W:90:5:400:14000
+E:1:1:1:2:1:1
+O:0:0:0:0
+B:KICK:INSANITY:8d8
+B:KICK:LOSE_ALL:10d12
+B:KICK:SHATTER:12d14
+B:KICK:HURT:35d1
+F:WILD_TOO | WILD_TOWN | WILD_SHORE | WILD_WASTE | WILD_WOOD | WILD_GRASS | 
+F:HAS_EGG | DROP_CORPSE | FEMALE | WILD_MOUNTAIN | WEIRD_MIND | COLD_BLOOD | 
+F:MORTAL | BASEANGBAND | MOVE_BODY | ORC | EVIL | FRIEND | IM_ACID | IM_POIS | 
+F:OPEN_DOOR | NO_FEAR | NO_STUN | REFLECTING | POWERFUL | AURA_ELEC | IM_ELEC | 
+F:RES_INER | RES_SHAR | NO_CONF | RES_NERV | ELDRITCH_HORROR | 
+F:IM_FIRE | RES_WATE | RES_PLAS | RES_NEXU | RES_TIME | RES_LITE | RES_SOUN | 
+S:1_IN_4 | 
+S:ARROW_4 | BR_POIS | HEAL | BR_ELEC | S_KIN | BR_CONF | BR_WALL | BRAIN_SMASH | 
+S:CAUSE_4 | SCARE | HOLD | HASTE | BLINK | TRAPS | BRAIN_SMASH | 
+D:These super cute stiletto heels are incredibly massive and unyielding, and 
+D:can cause great damage to your wimpy little body. If you pick a fight, don't 
+D:come to me crying when you inevitably end up battered and bruised. 
+
+N:7686:Dora
+G:$:u
+I:138:90d90:70:90:0
+W:90:100:400:14000
+E:1:1:1:2:1:1
+O:0:0:0:0
+B:KICK:INSANITY:8d8
+B:KICK:LOSE_ALL:10d12
+B:KICK:SHATTER:12d14
+B:KICK:HURT:35d1
+F:WILD_TOO | WILD_TOWN | WILD_SHORE | WILD_WASTE | WILD_WOOD | WILD_GRASS | 
+F:HAS_EGG | DROP_CORPSE | FEMALE | WILD_MOUNTAIN | WEIRD_MIND | COLD_BLOOD | 
+F:MORTAL | BASEANGBAND | MOVE_BODY | ORC | EVIL | FRIEND | IM_ACID | IM_POIS | 
+F:OPEN_DOOR | NO_FEAR | NO_STUN | REFLECTING | POWERFUL | AURA_ELEC | IM_ELEC | 
+F:RES_INER | RES_SHAR | NO_CONF | RES_NERV | ELDRITCH_HORROR | 
+F:IM_FIRE | RES_WATE | RES_PLAS | RES_NEXU | RES_TIME | RES_LITE | RES_SOUN | 
+S:1_IN_4 | 
+S:ARROW_4 | BR_POIS | HEAL | BR_ELEC | S_KIN | BR_CONF | BR_WALL | BRAIN_SMASH | 
+S:CAUSE_4 | SCARE | HOLD | HASTE | BLINK | TRAPS | BRAIN_SMASH | 
+S:MULTIPLY
+D:These super cute stiletto heels are incredibly massive and unyielding, and 
+D:can cause great damage to your wimpy little body. If you pick a fight, don't 
+D:come to me crying when you inevitably end up battered and bruised. 
+
+N:7687:Victoria
+G:A:u
+I:133:120d40:100:65:0
+W:80:5:1000:8500
+E:1:1:1:2:1:1
+O:0:0:0:0
+B:KICK:ABOMINATION:12d16
+B:KICK:INSANITY:10d12
+B:KICK:SOUND:2d30
+F:WILD_TOO | WILD_TOWN | WILD_WASTE | WILD_WOOD | WILD_MOUNTAIN | CAN_SWIM | 
+F:HAS_EGG | DROP_CORPSE | FEMALE | ATTR_MULTI | FORCE_MAXHP | FRIENDS | 
+F:BASH_DOOR | MORTAL | BASEANGBAND | COLD_BLOOD | WEIRD_MIND | POWERFUL | 
+F:TAKE_ITEM | DRAGON | EVIL | IM_ELEC | IM_FIRE | IM_COLD | NO_CONF | 
+F:REFLECTING | MOVE_BODY | IM_ACID | RES_TELE | RES_NEXU | RES_WATE | NO_FEAR | 
+F:RES_INER | RES_TIME | RES_GRAV | RES_WALL | NO_STUN | NO_SLEEP | RES_NERV | 
+F:ELDRITCH_HORROR | REFLECTING | 
+S:1_IN_5 | 
+S:BR_ELEC | BR_NETH | BR_DARK | BR_SOUN | BR_INER | BR_WALL | BR_MANA | BR_DISI | 
+S:BA_MANA | BRAIN_SMASH | CAUSE_4 | FORGET | HOLD | BR_NERV | TPORT | 
+D:If it was ever a bad idea to underestimate a female high-heeled sandal, it'd 
+D:be this one. Take this fight seriously or the massive heels will cause your 
+D:head to explode by slamming on the back of your skull repeatedly! 
+
+N:7688:Victoria
+G:A:u
+I:133:120d40:100:65:0
+W:80:100:1000:8500
+E:1:1:1:2:1:1
+O:0:0:0:0
+B:KICK:ABOMINATION:12d16
+B:KICK:INSANITY:10d12
+B:KICK:SOUND:2d30
+F:WILD_TOO | WILD_TOWN | WILD_WASTE | WILD_WOOD | WILD_MOUNTAIN | CAN_SWIM | 
+F:HAS_EGG | DROP_CORPSE | FEMALE | ATTR_MULTI | FORCE_MAXHP | FRIENDS | 
+F:BASH_DOOR | MORTAL | BASEANGBAND | COLD_BLOOD | WEIRD_MIND | POWERFUL | 
+F:TAKE_ITEM | DRAGON | EVIL | IM_ELEC | IM_FIRE | IM_COLD | NO_CONF | 
+F:REFLECTING | MOVE_BODY | IM_ACID | RES_TELE | RES_NEXU | RES_WATE | NO_FEAR | 
+F:RES_INER | RES_TIME | RES_GRAV | RES_WALL | NO_STUN | NO_SLEEP | RES_NERV | 
+F:ELDRITCH_HORROR | REFLECTING | 
+S:1_IN_5 | 
+S:BR_ELEC | BR_NETH | BR_DARK | BR_SOUN | BR_INER | BR_WALL | BR_MANA | BR_DISI | 
+S:BA_MANA | BRAIN_SMASH | CAUSE_4 | FORGET | HOLD | BR_NERV | TPORT | 
+S:MULTIPLY
+D:If it was ever a bad idea to underestimate a female high-heeled sandal, it'd 
+D:be this one. Take this fight seriously or the massive heels will cause your 
+D:head to explode by slamming on the back of your skull repeatedly! 
+
+N:7689:Roswitha
+G:m:D
+I:113:50d70:80:120:40
+W:90:5:2500:6000
+E:1:1:1:2:1:1
+O:0:0:0:0
+B:KICK:CONFUSE:8d8
+B:KICK:HALLU:8d8
+B:KICK:ICE:8d8
+F:WILD_TOO | WILD_TOWN | WILD_OCEAN | WILD_MOUNTAIN | RAND_25 | 
+F:HAS_EGG | DROP_CORPSE | FEMALE | FORCE_SLEEP | IM_POIS | DRAGON | 
+F:OPEN_DOOR | MORTAL | BASEANGBAND | TAKE_ITEM | WEIRD_MIND | 
+F:RES_SOUN | RES_GRAV | RES_DARK | RES_SHAR | IM_COLD | 
+F:ELDRITCH_HORROR | IM_ACID | RES_NETH | RES_WATE | RES_DISE | 
+F:NO_FEAR | NO_CONF | NO_CUT | RES_TIME | RES_CHAO | RES_WALL | 
+S:1_IN_3
+S:BO_WATE | BR_ICEE | 
+D:Enjoy these icy stiletto pumps. 
+
+N:7690:Roswitha
+G:m:D
+I:113:50d70:80:120:40
+W:90:100:2500:6000
+E:1:1:1:2:1:1
+O:0:0:0:0
+B:KICK:CONFUSE:8d8
+B:KICK:HALLU:8d8
+B:KICK:ICE:8d8
+F:WILD_TOO | WILD_TOWN | WILD_OCEAN | WILD_MOUNTAIN | RAND_25 | 
+F:HAS_EGG | DROP_CORPSE | FEMALE | FORCE_SLEEP | IM_POIS | DRAGON | 
+F:OPEN_DOOR | MORTAL | BASEANGBAND | TAKE_ITEM | WEIRD_MIND | 
+F:RES_SOUN | RES_GRAV | RES_DARK | RES_SHAR | IM_COLD | 
+F:ELDRITCH_HORROR | IM_ACID | RES_NETH | RES_WATE | RES_DISE | 
+F:NO_FEAR | NO_CONF | NO_CUT | RES_TIME | RES_CHAO | RES_WALL | 
+S:1_IN_3
+S:BO_WATE | BR_ICEE | 
+S:MULTIPLY
+D:Enjoy these icy stiletto pumps. 
+
+N:7691:Sing
+G:V:U
+I:140:150d70:50:120:35
+W:99:5:4000:16000
+E:1:1:1:2:1:1
+O:0:0:0:0
+B:KICK:PARALYZE:8d8
+B:KICK:EXP_80:10d12
+B:KICK:INERTIA:5d10
+B:KICK:EAT_ITEM:5d8
+F:WILD_TOO | WILD_TOWN | WILD_WASTE | WILD_WOOD | WILD_MOUNTAIN |
+F:HAS_EGG | DROP_CORPSE | FEMALE | FORCE_SLEEP | WILD_GRASS |
+F:OPEN_DOOR | MORTAL | BASEANGBAND | TAKE_ITEM | CAN_SWIM |
+F:CAN_FLY | ELDRITCH_HORROR | NO_SLEEP | IM_COLD | IM_POIS | 
+F:IM_FIRE | IM_ACID | UNDEAD | COLD_BLOOD | EVIL | RES_NETH | 
+F:RES_INER | RES_SHAR | RES_NERV | REFLECTING | IM_ELEC | 
+F:RES_WATE | RES_PLAS | RES_NEXU | NO_FEAR | NO_STUN | NO_CONF | 
+F:RES_TIME | RES_LITE | RES_SOUN | RES_CHAO | RES_WALL | RES_DARK | 
+F:RES_ETHE | RES_MIND | 
+S:1_IN_4
+S:BA_DARK | HOLD | BR_NERV | 
+D:Sing's wooden sandals are irresistible. Once they land a kick, you 
+D:just can't fight back anymore until she stops kicking you, which 
+D:she never will as long as you've not been reduced to a sorry lump 
+D:on the floor yet. 
+
+N:7692:Sing
+G:V:U
+I:140:150d70:50:120:35
+W:99:100:4000:16000
+E:1:1:1:2:1:1
+O:0:0:0:0
+B:KICK:PARALYZE:8d8
+B:KICK:EXP_80:10d12
+B:KICK:INERTIA:5d10
+B:KICK:EAT_ITEM:5d8
+F:WILD_TOO | WILD_TOWN | WILD_WASTE | WILD_WOOD | WILD_MOUNTAIN |
+F:HAS_EGG | DROP_CORPSE | FEMALE | FORCE_SLEEP | WILD_GRASS |
+F:OPEN_DOOR | MORTAL | BASEANGBAND | TAKE_ITEM | CAN_SWIM |
+F:CAN_FLY | ELDRITCH_HORROR | NO_SLEEP | IM_COLD | IM_POIS | 
+F:IM_FIRE | IM_ACID | UNDEAD | COLD_BLOOD | EVIL | RES_NETH | 
+F:RES_INER | RES_SHAR | RES_NERV | REFLECTING | IM_ELEC | 
+F:RES_WATE | RES_PLAS | RES_NEXU | NO_FEAR | NO_STUN | NO_CONF | 
+F:RES_TIME | RES_LITE | RES_SOUN | RES_CHAO | RES_WALL | RES_DARK | 
+F:RES_ETHE | RES_MIND | 
+S:1_IN_4
+S:BA_DARK | HOLD | BR_NERV | 
+S:MULTIPLY
+D:Sing's wooden sandals are irresistible. Once they land a kick, you 
+D:just can't fight back anymore until she stops kicking you, which 
+D:she never will as long as you've not been reduced to a sorry lump 
+D:on the floor yet. 
+
+N:7693:Bianca
+G:$:D
+I:145:50d125:90:160:40
+W:80:5:2000:5800
+E:1:1:1:2:1:1
+O:0:0:0:0
+B:KICK:LOSE_ALL:10d12
+B:KICK:RANDOM:8d8
+F:WILD_TOO | WILD_MOUNTAIN | WILD_VOLCANO | ELDRITCH_HORROR | 
+F:HAS_EGG | DROP_CORPSE | FEMALE | FORCE_SLEEP | IM_COLD | NO_SLEEP | 
+F:OPEN_DOOR | MORTAL | BASEANGBAND | TAKE_ITEM | CAN_SWIM | IM_POIS | 
+F:IM_ELEC | IM_ACID | IM_FIRE | EVIL | RES_NETH | NO_FEAR | GIANT | 
+F:RES_DARK | RES_TIME | RES_SOUN | RES_WALL | RES_SHAR | 
+F:REGENERATE | RES_WATE | RES_PLAS | RES_DISE | RES_LITE | RES_INER | 
+F:RES_GRAV | RES_NERV | RES_ETHE | 
+S:1_IN_3
+S:BR_INER | CAUSE_4 | MIND_BLAST | BR_MIND | BR_RADI | 
+D:Somehow, you spontaneously come just from seeing these absolutely 
+D:gorgeous black sandals with thick block heels. Now you want to 
+D:experience how it feels to be trampled underneath the very erotic 
+D:female high heels. So please just stand there and let her kick you 
+D:repeatedly. 
+
+N:7694:Bianca
+G:$:D
+I:145:50d125:90:160:40
+W:80:100:2000:5800
+E:1:1:1:2:1:1
+O:0:0:0:0
+B:KICK:LOSE_ALL:10d12
+B:KICK:RANDOM:8d8
+F:WILD_TOO | WILD_MOUNTAIN | WILD_VOLCANO | ELDRITCH_HORROR | 
+F:HAS_EGG | DROP_CORPSE | FEMALE | FORCE_SLEEP | IM_COLD | NO_SLEEP | 
+F:OPEN_DOOR | MORTAL | BASEANGBAND | TAKE_ITEM | CAN_SWIM | IM_POIS | 
+F:IM_ELEC | IM_ACID | IM_FIRE | EVIL | RES_NETH | NO_FEAR | GIANT | 
+F:RES_DARK | RES_TIME | RES_SOUN | RES_WALL | RES_SHAR | 
+F:REGENERATE | RES_WATE | RES_PLAS | RES_DISE | RES_LITE | RES_INER | 
+F:RES_GRAV | RES_NERV | RES_ETHE | 
+S:1_IN_3
+S:BR_INER | CAUSE_4 | MIND_BLAST | BR_MIND | BR_RADI | 
+S:MULTIPLY
+D:Somehow, you spontaneously come just from seeing these absolutely 
+D:gorgeous black sandals with thick block heels. Now you want to 
+D:experience how it feels to be trampled underneath the very erotic 
+D:female high heels. So please just stand there and let her kick you 
+D:repeatedly. 
+
 
 
 
